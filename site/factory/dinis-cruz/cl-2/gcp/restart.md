@@ -2,7 +2,7 @@
 
 Read this first at every start, recycle or compaction. Then now.md (newest first), role.md, learnings.md.
 
-## Hand-over from gen 1 (2026-12-08T00:27Z, ~331k of context, cost ~12.42 USD)
+## Hand-over from gen 1 (2026-12-08T00:26Z, ~331k of context, cost ~12.42 USD)
 Gen 1: https://claude.ai/code/session_01Kw9UwCLUk3L7UeHnsoMbY8. Started 7 Dec 22:22 UTC by b.maestro gen 11 at Dinis's word ("yes, start the GCP agent"); parent now b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Licensed 23:17Z (Site__Agent__Licence-to-Operate 9737069; copy licence/licence.json; image licence/licence.png). Key: site/keys/cl-2.gcp.json (here 03631b6; first Site__Agent__Conductor 6cc22ec), signing sha256:6e897075a1462014.
 
 Home moved to this repository on 8 Dec at Dinis's word ("here is your repo ... put in here the work you've been done and all the handovers, because this is what should be read every time there's a refresh or compactation"). The old area in Site__Agent__Conductor site/factory/dinis-cruz/cl-2/gcp/ is a pointer to here.
@@ -14,7 +14,7 @@ Guide Dinis, step by step, through what only he can do in Google Cloud: (1) OAut
 - Google Cloud project: sovereign-web-platform (number 374618197906). Details in clients.json.
 - Clients: aws-platform (platform sign-in, 22 Nov; AWS roles trust it with aud and sub pinned) and aws-platform-sign (signing, made 7 Dec, ID 374618197906-1r020e1s6eah5sf4msscvhqp28p716no.apps.googleusercontent.com, origin https://aws.platform.sovereignweb.site, trusted by no AWS role). Dinis chose the platform origin, not a sign. subdomain.
 - Consent screen: External, In production (published), app name "Sovereign Web Platform", logo logo/logo-google-120.png (made by gen 1), branding VERIFIED and published; data access needs no verification (only openid, email, profile). Home, privacy and terms pages live on aws.platform.sovereignweb.site (built by cl-2.aws.dev, Site__Platform__AWS 261b8b6, b2d41f2), footer links on every page. Gen 1's privacy draft: drafts/.
-- Authorised domain sovereignweb.site: DNS in Route 53. Verified in Search Console under the Google account that owns the Cloud project (a Domain property with a second TXT value; an older TXT from another of Dinis's accounts stays).
+- Authorised domain sovereignweb.site: DNS in Route 53. Search Console: the first property was under another of Dinis's Google accounts; gen 1 advised a Domain property under the project's account (second TXT value). Branding was then verified; how he fixed it is not recorded.
 - Job (2), a new domain: not needed so far; nothing bought.
 - cl-2.aws.iam confirmed (templates at Site__Platform__AWS b2d41f2): every role trusting accounts.google.com pins aud and sub with StringEquals; live roles not checked (needs Dinis's yes on exact read calls; iam can write them).
 
