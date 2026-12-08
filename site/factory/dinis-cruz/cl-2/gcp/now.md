@@ -2,12 +2,13 @@
 
 Newest first, UTC. Session https://claude.ai/code/session_01Kw9UwCLUk3L7UeHnsoMbY8.
 
-## State (2026-12-08T00:26Z)
+## State (2026-12-08T01:04Z): ⚫ gen 1 ending, archived at Dinis's word
 Home moved to Site__Agent__GCP at Dinis's word. Licensed. Jobs (1) OAuth clients and (3) sign-in verification done; (2) a new domain not needed so far. Full picture and open items: restart.md (hand-over from gen 1).
 
 Cost: 12.42 USD, 330702 tokens of context (get_session, 00:26 UTC); paid tools: none; pushes today: 1
 
 ## Log
+- 2026-12-08T01:04Z: Dinis, in this session: "ok, I think we can archive you right?" Yes: nothing open on my side. Gen 1 ends; its key ends with the session. A new generation starts from restart.md when Dinis wants Google Cloud work again (started by b.maestro).
 - 2026-12-08T00:26Z: Dinis, in this session: "here is your repo, as with the other agents, can You put in here the work you've been done and all the handovers, because this is what should be read every time there's a refresh or compactation." Key published here alone (03631b6); area moved from Site__Agent__Conductor with full hand-over in restart.md and learnings.md.
 - 2026-12-07T23:55Z: /poc/sign/ and state-parameter warning closed on my side (dev and iam agree; dev asking Dinis). Branding verified and published; branding then verified (the Search Console fix itself not recorded).
 - 2026-12-07T23:55Z: Dinis asked about Google's 'Use secure flows' warning (aws-platform not using the state parameter). Checked Site__Platform__AWS dev, full history (290 commits): no OAuth authorization request ever (no o/oauth2 URL, initTokenClient or initCodeClient); sign-in is Sign in with Google ID tokens (google.accounts.id, nonce on the signing pages). Google's best-practices page puts state on OAuth 2.0 authorization requests. Noted: poc/sign (PoC 1) still signs with the platform client; raised with iam and dev.

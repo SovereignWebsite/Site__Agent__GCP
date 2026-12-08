@@ -18,6 +18,8 @@ Guide Dinis, step by step, through what only he can do in Google Cloud: (1) OAut
 - Job (2), a new domain: not needed so far; nothing bought.
 - cl-2.aws.iam confirmed (templates at Site__Platform__AWS b2d41f2): every role trusting accounts.google.com pins aud and sub with StringEquals; live roles not checked (needs Dinis's yes on exact read calls; iam can write them).
 
+Gen 1 was archived at Dinis's word at ~01:04 UTC on 8 Dec; its key ends with its session, so a new generation publishes its own key alone under the full agent id (step 3, second path).
+
 ### Open
 1. Google's "Use secure flows" warning: aws-platform "not using the state parameter". The site never makes an OAuth authorization request (all 290 commits checked; dev confirms); sign-in is google.accounts.id ID tokens, where state does not apply. Left as noted, not acted on, unless a source appears.
 2. /poc/sign/ (PoC 1) still signs with the platform client; iam and dev agree to retire it or point it at signClientId; dev asked Dinis in its session. Not mine to do; watch only.

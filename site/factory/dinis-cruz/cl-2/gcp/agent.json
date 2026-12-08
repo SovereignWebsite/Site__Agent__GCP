@@ -25,11 +25,11 @@
       "SovereignWebsite/Site__Platform__AWS dev"
     ]
   },
-  "state": "licensed; jobs (1) OAuth clients and (3) sign-in verification done; (2) domain not needed so far",
+  "state": "⚫ gen 1 archived at Dinis's word (8 Dec); next generation starts from restart.md",
   "waiting_on": {
-    "what": "nothing open with Dinis on Google Cloud; /poc/sign/ switch is dev's, at Dinis's yes",
+    "what": "nothing",
     "who": "none",
-    "since": "2026-12-08T00:00Z"
+    "since": "2026-12-08T01:04Z"
   },
   "budget": {
     "owner": "Dinis Cruz (account B, budget mode)",
@@ -40,5 +40,5 @@
   "recycle": "♻️ and hand-over in restart.md at 380k",
   "licence": "LICENSED: Site__Agent__Licence-to-Operate 9737069 (licences/cl-2.gcp/gen1/licence.json); copy licence/licence.json",
   "setup": "setup.json",
-  "updated": "2026-12-08T00:26Z"
+  "updated": "2026-12-08T01:04Z"
 }
