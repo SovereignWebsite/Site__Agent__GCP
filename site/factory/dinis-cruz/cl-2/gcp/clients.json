@@ -1,0 +1,36 @@
+{
+  "project": "sovereign-web-platform (project number 374618197906)",
+  "consent_screen": {
+    "user_type": "External",
+    "publishing_status": "In production; branding verified and published (7 Dec 2026)",
+    "user_cap": "1 user (1 test, 0 other) / 100, as on Dinis's screenshot 23:16 UTC"
+  },
+  "clients": [
+    {
+      "name": "aws-platform-sign",
+      "type": "Web application",
+      "created": "2026-12-07",
+      "client_id": "374618197906-1r020e1s6eah5sf4msscvhqp28p716no.apps.googleusercontent.com",
+      "authorised_javascript_origins": [
+        "https://aws.platform.sovereignweb.site"
+      ],
+      "trusted_by_aws_roles": "never (signing client)",
+      "source": "Dinis, in this session, 23:16 UTC"
+    },
+    {
+      "name": "aws-platform",
+      "type": "Web application",
+      "created": "2026-11-22",
+      "client_id": "374618197906-2c9m... (truncated on screenshot; full ID in Site__Platform__AWS config)",
+      "role": "platform sign-in client"
+    }
+  ],
+  "secrets": "never recorded",
+  "branding": {
+    "home": "https://aws.platform.sovereignweb.site/",
+    "privacy": "https://aws.platform.sovereignweb.site/privacy/",
+    "terms": "https://aws.platform.sovereignweb.site/terms-of-service/",
+    "logo": "not uploaded (logo/logo-google-120.png ready)",
+    "pages_live": "yes, 200 (Site__Platform__AWS 261b8b6); home page links both (b2d41f2, checked)"
+  }
+}
