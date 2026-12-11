@@ -33,7 +33,7 @@
       "role": "parent's rules",
       "access": "read (clone --depth 1)",
       "push_needed": false,
-      "checked": "read at clone 2026-12-11T13:02Z (dev head)"
+      "checked": "00bc1cc"
     },
     {
       "repo": "SovereignWebsite/Site__Agent__JML",
@@ -41,7 +41,7 @@
       "role": "set-up standard",
       "access": "read (clone --depth 1)",
       "push_needed": false,
-      "checked": "read at clone 2026-12-11T13:02Z (dev head)"
+      "checked": "998f585"
     },
     {
       "repo": "SovereignWebsite/Site__Platform__AWS and Site__Agent__AWS, AgentiCCells/AgentiCCells__Cell__Email, Site__Tool__Google__Gmail, __Calendar, __Drive",
@@ -84,7 +84,7 @@
   },
   "recycle": {
     "mark": 600000,
-    "recycle_by": 700000,
+    "recycle_by": 650000,
     "rule": "Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 10:44 UTC: no new generation before 600k (supersedes the 380k in the start prompt and this repository's CLAUDE.md copy)",
     "handover_file": "restart.md",
     "successor_started_by": "cl-1.maestro"
@@ -92,10 +92,10 @@
   "licence": {
     "file": null,
     "commit": null,
-    "state": "round open (Site__Agent__Licence-to-Operate 2d8b8e1); JML conditions (Site__Agent__JML ff8700e), fixes pushed"
+    "state": "round open (Site__Agent__Licence-to-Operate 2d8b8e1); JML pass (Site__Agent__JML 739b472); ABP and security-accountant via account C"
   },
   "wake": "none",
-  "updated_at": "2026-12-11T13:09Z",
+  "updated_at": "2026-12-11T13:11Z",
   "private_repositories": "never (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; state lives in this repository."
 }
