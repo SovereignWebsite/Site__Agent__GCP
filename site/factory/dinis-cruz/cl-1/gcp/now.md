@@ -14,6 +14,7 @@ Open:
 Cost: 5.39 USD, 200017 tokens of context (get_session, 13:07 UTC); paid tools: none; pushes today: 5
 
 ## Log
+- 2026-12-11T14:19Z: Dinis proposed Site__Agent__Google-APIs with cl-1.google-apis.conductor, .gmail, .calendar, .data, .chat; the app data test thread to move to the session that builds it. Answered: good name; suggested a contacts agent, a cell repository, and the split with cl-1.gcp (console and verification) vs google-apis (code).
 - 2026-12-11T14:17Z: Dinis: "yes, pass it to the maestro"; on the domain: "we are going to be very clear that this is a legit app and not affiliated with Google; also at the start this is going to be mainly used by us and our team, so we can live with some big warnings". Decision: appdata.google.tool.sovereignweb.site stays. Passed to cl-1.maestro (repository and DNS via cl-1.infra). Test page now says who runs it and links Contact us.
 - 2026-12-11T14:06Z: Dinis: "yes, write the test first and what about if put this on appdata.google.tool.sovereignweb.site ?". Test written: appdata-test/ (shared vs per-client app data, quota, clean-up). Domain not live yet (no DNS); needs repository and DNS from cl-1.infra on his word.
 - 2026-12-11T13:20Z: Dinis asked whether the per-user, per-site private store is "Google application data". Answered: yes, the Drive application data folder; three facts the docs leave open recorded in notes/2026-12-11__google-as-user-store.md.
