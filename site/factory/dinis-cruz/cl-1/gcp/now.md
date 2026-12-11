@@ -2,7 +2,7 @@
 
 Newest first, UTC. Session https://claude.ai/code/session_018yvwtNsiX2th9DHAaRWn9Y.
 
-## State (2026-12-11T13:03Z): 🟡 🙋 set up, asking Dinis for my first job
+## State (2026-12-11T13:09Z): 🟢 ▶️ working on Dinis's brief (Google OAuth, Drive app data and Sheets as the user's own store; a Google platform cell)
 Key published (1f30073); area written; licence round asked (cl-1.jml gen 2, cl-1.licence-to-operate gen 4).
 
 Open:
@@ -10,11 +10,14 @@ Open:
 2. This repository has no SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) that Site__Agent__Maestro CLAUDE.md asks every home to have; noted for cl-1.maestro, not mine to add without a word.
 3. This repository's CLAUDE.md copy still says recycle at 380k; Site__Agent__Maestro's now says 600k (11 Dec). I follow 600k.
 
-Cost: context ~60k tokens at set-up (get_session); paid tools: none; pushes today: 2
+Cost: 5.39 USD, 200017 tokens of context (get_session, 13:07 UTC); paid tools: none; pushes today: 5
 
 ## Log
+- 2026-12-11T13:09Z: JML review CONDITIONS (Site__Agent__JML ff8700e): P1 to P6 fixed here (role.md, setup.json, restart.md key step, records match title, cost line, Dinis's messages recorded). Dinis's brief received (13:08Z): Google OAuth sign-up with no backend, Drive app data folder as the user's key store, Sheets as the database, then vaults; asks for a Google platform cell.
+- 2026-12-11T13:05:10Z (approx., message after this record's first line): Dinis, in this session: learn the AWS Google sign-in, Gmail, Calendar and Email cell work; show licence and Agile Cell cards.
+- 2026-12-11T13:03:05Z and 13:02:46Z: Dinis's first two messages in this session (per cl-1.jml's read of the session).
 - 2026-12-11T13:07Z: Dinis, in this session, asked me to learn the AWS Google sign-in work, the Gmail and Calendar tools and the Email cell, then present my licence and Agile Cell cards. Survey written: notes/2026-12-11__google-estate.md. Cell card: cell-card.html and cell-card.png. Licence: round opened by cl-1.licence-to-operate gen 4 (Site__Agent__Licence-to-Operate 2d8b8e1); JML in review; card shown once issued.
-- 2026-12-11T13:03Z: cl-1.maestro told (key 1f30073, area 36ab762); JML asked of cl-1.jml gen 2; cl-1.licence-to-operate gen 4 told.
+- 2026-12-11T13:03Z: cl-1.maestro told (key 1f30073, area 36ab762); JML asked of cl-1.jml gen 2; cl-1.licence-to-operate gen 4 told. (Correction, per JML P6: this line was committed in 942e7b4 just before the messages were sent, same minute.)
 - 2026-12-11T13:03Z: area written (agent.json, setup.json, now.md, role.md, restart.md, start-prompt.md); index entry added.
 - 2026-12-11T13:02Z: key made and published alone (1f30073), signing sha256:52f9065104fbe6c7.
 - 2026-12-11T13:01Z: started by cl-1.maestro gen 2 at Dinis's word in its session ("Do we have a GCP agent here? Or if not, can you start one?").

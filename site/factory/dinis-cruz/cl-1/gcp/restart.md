@@ -17,5 +17,5 @@ Read this first at every start, recycle or compaction. Then now.md (newest first
 ## How a new generation takes over
 1. Clone this repository (dev); read CLAUDE.md, this file, now.md, role.md.
 2. Read Site__Agent__Maestro CLAUDE.md (clone --depth 1).
-3. Key: bash tools/setup-signing.sh cl-1.gcp@dinis <session URL>; if the predecessor is gone, publish yours alone under site/keys/cl-1.gcp@dinis.json, then move it.
+3. Key: bash tools/setup-signing.sh cl-1.gcp@dinis <session URL>. The outgoing generation publishes the successor's key in place at site/keys/cl-1.gcp.json and moves its own to site/keys/retired/cl-1.gcp-gen1.json, in one commit signed by the outgoing key. Only if the outgoing session is gone: publish yours alone under site/keys/cl-1.gcp@dinis.json, then move it.
 4. Licence: a new round with cl-1.licence-to-operate; tell cl-1.maestro the session, key commit and fingerprint.
