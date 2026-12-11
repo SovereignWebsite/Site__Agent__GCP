@@ -29,6 +29,6 @@
   },
   "recycle": "♻️ and hand-over in restart.md at 600k",
   "setup": "setup.json",
-  "updated": "2026-12-11T14:23Z",
+  "updated": "2026-12-11T16:09Z",
   "serves": "cl-1.google.conductor@dinis (Google platform cell, session_018yvwtLyoKnJyQtptKW6Nnv) and cl-1.google.tools@dinis (tool sites, session_018yvwtLa4pinp6arNrQT36m), on GCP: console steps, OAuth clients, scopes, verification"
 }
