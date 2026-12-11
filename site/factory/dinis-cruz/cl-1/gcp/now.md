@@ -8,12 +8,13 @@ Key published (1f30073); area written; licence round asked (cl-1.jml gen 2, cl-1
 Open:
 0. Guide Dinis through the new client in sovereign-web-platform once the PoC's origin (domain) is known; which project the PoC is for is still open.
 1. First job from Dinis (asked in this session).
-2. This repository has no SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) that Site__Agent__Maestro CLAUDE.md asks every home to have; noted for cl-1.maestro, not mine to add without a word.
-3. This repository's CLAUDE.md copy still says recycle at 380k; Site__Agent__Maestro's now says 600k (11 Dec). I follow 600k.
+2. (closed 22:01Z, fdf6af6) This repository had no SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) that Site__Agent__Maestro CLAUDE.md asks every home to have; noted for cl-1.maestro, not mine to add without a word.
+3. (closed 22:01Z, fdf6af6) This repository's CLAUDE.md copy said recycle at 380k; Site__Agent__Maestro's now says 600k (11 Dec). I follow 600k.
 
 Cost: 5.39 USD, 200017 tokens of context (get_session, 13:07 UTC); paid tools: none; pushes today: 5
 
 ## Log
+- 2026-12-11T22:01Z: cl-1.infra, on Dinis's yes in its session: Site__Agent__GCP fdf6af6 adds the compaction hook and puts the 600k rule in CLAUDE.md (open items 2 and 3 closed); IaC 6656dd6 moves Contacts to contacts.google.tool.sovereignweb.site (DNS apply, then certificate; cl-1.google.tools sets site/CNAME).
 - 2026-12-11T21:10Z: Dinis: "So you ask for the info to create that DNS entry for you." Checked: appdata.google.tool.sovereignweb.site already live (CNAME to sovereignwebsite.github.io, 200, repo Site__Tool__Google__AppData b9e2d53; test page not yet published there). Contacts: repo exists (9604f8a) but no DNS. Sent cl-1.infra the exact entry (CNAME contacts.google.tool.sovereignweb.site to sovereignwebsite.github.io., TTL 300, zone sovereignweb.site) and the repo CNAME and Pages custom-domain change.
 - 2026-12-11T16:09Z: Dinis: "It's ok use Google.* , since it can handle both situations". Decision: the cell stays cl-1.google.* (cl-1.google.conductor, cl-1.google.tools); the Google-APIs names are dropped. I serve the cell on GCP (console, clients, scopes, verification).
 - 2026-12-11T14:22Z: cl-1.maestro, on Dinis's yes in its session (14:22Z), started cl-1.google.conductor@dinis (session_018yvwtLyoKnJyQtptKW6Nnv) and cl-1.google.tools@dinis (session_018yvwtLa4pinp6arNrQT36m, keeper of the tool sites incl. contacts and appdata; owns publishing the appdata test). Names differ from Dinis's Google-APIs proposal in this session (14:19Z); asked him which stands.
