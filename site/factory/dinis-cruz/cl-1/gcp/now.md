@@ -13,6 +13,7 @@ Open:
 Cost: context ~60k tokens at set-up (get_session); paid tools: none; pushes today: 2
 
 ## Log
+- 2026-12-11T13:07Z: Dinis, in this session, asked me to learn the AWS Google sign-in work, the Gmail and Calendar tools and the Email cell, then present my licence and Agile Cell cards. Survey written: notes/2026-12-11__google-estate.md. Cell card: cell-card.html and cell-card.png. Licence: round opened by cl-1.licence-to-operate gen 4 (Site__Agent__Licence-to-Operate 2d8b8e1); JML in review; card shown once issued.
 - 2026-12-11T13:03Z: cl-1.maestro told (key 1f30073, area 36ab762); JML asked of cl-1.jml gen 2; cl-1.licence-to-operate gen 4 told.
 - 2026-12-11T13:03Z: area written (agent.json, setup.json, now.md, role.md, restart.md, start-prompt.md); index entry added.
 - 2026-12-11T13:02Z: key made and published alone (1f30073), signing sha256:52f9065104fbe6c7.
