@@ -14,6 +14,7 @@ Open:
 Cost: 5.39 USD, 200017 tokens of context (get_session, 13:07 UTC); paid tools: none; pushes today: 5
 
 ## Log
+- 2026-12-11T14:06Z: Dinis: "yes, write the test first and what about if put this on appdata.google.tool.sovereignweb.site ?". Test written: appdata-test/ (shared vs per-client app data, quota, clean-up). Domain not live yet (no DNS); needs repository and DNS from cl-1.infra on his word.
 - 2026-12-11T13:20Z: Dinis asked whether the per-user, per-site private store is "Google application data". Answered: yes, the Drive application data folder; three facts the docs leave open recorded in notes/2026-12-11__google-as-user-store.md.
 - 2026-12-11T13:19Z: Dinis, in this session: "yes, pass both to the maestro and use a new client"; asked for agents for gmail, calendar, contacts and chat .google.tool.sovereignweb.site (screenshot of the Gmail tool home page). Passed verbatim to cl-1.maestro: Google platform cell, tool-site agents, licence-round caching. Decision recorded: the user-store PoC uses a new OAuth client in sovereign-web-platform (Dinis creates it; I guide). Checked: gmail, calendar, chat, drive sites 200; contacts has no site or repository.
 - 2026-12-11T13:11Z: JML PASS on re-check (Site__Agent__JML 739b472). Notes met: checked commits recorded; recycle_by 650000 (600k mark, maestros alone at 700k).
