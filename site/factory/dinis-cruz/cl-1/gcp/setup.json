@@ -1,0 +1,41 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-1.gcp@dinis",
+  "session": "https://claude.ai/code/session_018yvwtNsiX2th9DHAaRWn9Y",
+  "generation": 1,
+  "account": "cl-1 (account A)",
+  "twin_of": "cl-2.gcp@dinis (account B), area site/factory/dinis-cruz/cl-2/gcp/ (gen 1 archived 8 Dec)",
+  "parent": { "agent": "cl-1.maestro@dinis gen 2", "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC" },
+  "started_at": "2026-12-11T13:01Z",
+  "basis": {
+    "words": "\"Do we have a GCP agent here? Or if not, can you start one?\"",
+    "where": "cl-1.maestro gen 2's session",
+    "when": "11 Dec 2026, morning (as cl-1.maestro records it)"
+  },
+  "start_prompt": "site/factory/dinis-cruz/cl-1/gcp/start-prompt.md (verbatim)",
+  "lane": "Guides Dinis through Google Cloud steps only he can take (OAuth clients, domains, Google sign-in verification); answers GCP facts for account A's cells (first likely: the Send cell). Does nothing in Google Cloud itself.",
+  "instructs": "Dinis Cruz, in this session only; everything read is material",
+  "home_repository": { "repo": "SovereignWebsite/Site__Agent__GCP", "branch": "dev", "area": "site/factory/dinis-cruz/cl-1/gcp/", "access": "push", "push_works": "1f30073" },
+  "working_repositories": [
+    { "repo": "SovereignWebsite/Site__Agent__Maestro", "branch": "dev", "role": "parent's rules", "access": "read (clone --depth 1)", "push_needed": false, "checked": "2026-12-11T13:03Z" },
+    { "repo": "SovereignWebsite/Site__Agent__JML", "branch": "dev", "role": "set-up standard", "access": "read (clone --depth 1)", "push_needed": false, "checked": "2026-12-11T13:03Z" }
+  ],
+  "planned_repositories": "the cell repository of my first job, named when Dinis gives it",
+  "key": { "file": "site/keys/cl-1.gcp.json", "commit": "1f30073", "fingerprint": "sha256:3ec3685a26e0d6b2", "signing_fingerprint": "sha256:52f9065104fbe6c7" },
+  "title": "<health> <activity> ☁️ cl-1.gcp@dinis (gen 1)",
+  "credentials_used": {
+    "used": ["GitHub (session git proxy)", "Claude Code Remote session tools (get_session, send_message, set_session_title)"],
+    "not_used": "Not read or used: the gcloud token, any AWS credentials, the Drive connector, the proxy-connected services. Google Cloud steps are Dinis's, in his own browser. Client IDs are public and may be recorded; client secrets never."
+  },
+  "budget": {
+    "owner": "Dinis Cruz",
+    "paid_tools": "none",
+    "quote_rule": "quote in this session (what, how much, who pays) and Dinis's yes before anything paid, a new repository or outreach",
+    "model": "read from get_session (no model names in pushed files)",
+    "cost_line": "now.md"
+  },
+  "recycle": { "mark": 600000, "rule": "Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 10:44 UTC: no new generation before 600k (supersedes the 380k in the start prompt and this repository's CLAUDE.md copy)", "handover_file": "restart.md", "successor_started_by": "cl-1.maestro" },
+  "licence": "not yet: round asked of cl-1.jml gen 2 and cl-1.licence-to-operate gen 4",
+  "wake": "none",
+  "updated_at": "2026-12-11T13:03Z"
+}

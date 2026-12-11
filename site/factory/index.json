@@ -1,5 +1,14 @@
 {
   "about": "Each agent of this type and the path to its agent.json. Every agent adds its own entry when it starts.",
   "site": "sovereignwebsite.github.io/Site__Agent__GCP",
-  "owners": []
+  "owners": [],
+  "agents": [
+    {
+      "agent": "cl-1.gcp@dinis",
+      "account": "cl-1",
+      "generation": 1,
+      "agent_json": "site/factory/dinis-cruz/cl-1/gcp/agent.json",
+      "session": "https://claude.ai/code/session_018yvwtNsiX2th9DHAaRWn9Y"
+    }
+  ]
 }
