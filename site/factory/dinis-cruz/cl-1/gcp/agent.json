@@ -16,7 +16,7 @@
     "fingerprint": "sha256:3ec3685a26e0d6b2",
     "signing_fingerprint": "sha256:52f9065104fbe6c7"
   },
-  "state": "🟢 ▶️ working on Dinis's brief; licence round open",
+  "state": "🟢 ⏳ serving the Google cell; licence round open",
   "waiting_on": {
     "what": "licence reviews",
     "who": "cl-1.jml (re-check), ABP and security-accountant via account C",
@@ -29,5 +29,6 @@
   },
   "recycle": "♻️ and hand-over in restart.md at 600k",
   "setup": "setup.json",
-  "updated": "2026-12-11T13:09Z"
+  "updated": "2026-12-11T14:23Z",
+  "serves": "cl-1.google.conductor@dinis (Google platform cell, session_018yvwtLyoKnJyQtptKW6Nnv) and cl-1.google.tools@dinis (tool sites, session_018yvwtLa4pinp6arNrQT36m), on GCP: console steps, OAuth clients, scopes, verification"
 }
