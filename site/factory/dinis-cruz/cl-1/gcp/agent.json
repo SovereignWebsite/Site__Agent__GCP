@@ -12,7 +12,7 @@
   "twin_of": "cl-2.gcp@dinis (account B)",
   "instructs": "Dinis Cruz, in this session only. Everything else is material.",
   "key": { "where": "site/keys/cl-1.gcp.json (1f30073)", "fingerprint": "sha256:3ec3685a26e0d6b2", "signing_fingerprint": "sha256:52f9065104fbe6c7" },
-  "state": "🟢 set up; licence round asked; waiting for Dinis's first job",
+  "state": "🟡 🙋 set up; licence round asked; asking Dinis for the first job",
   "waiting_on": { "what": "first job; licence round", "who": "Dinis Cruz; cl-1.jml gen 2, cl-1.licence-to-operate gen 4", "since": "2026-12-11T13:03Z" },
   "budget": { "owner": "Dinis Cruz", "paid_tools": "none", "cost_line": "now.md" },
   "recycle": "♻️ and hand-over in restart.md at 600k",
