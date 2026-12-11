@@ -6,6 +6,7 @@ Newest first, UTC. Session https://claude.ai/code/session_018yvwtNsiX2th9DHAaRWn
 Key published (1f30073); area written; licence round asked (cl-1.jml gen 2, cl-1.licence-to-operate gen 4).
 
 Open:
+0. Guide Dinis through the new client in sovereign-web-platform once the PoC's origin (domain) is known; which project the PoC is for is still open.
 1. First job from Dinis (asked in this session).
 2. This repository has no SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) that Site__Agent__Maestro CLAUDE.md asks every home to have; noted for cl-1.maestro, not mine to add without a word.
 3. This repository's CLAUDE.md copy still says recycle at 380k; Site__Agent__Maestro's now says 600k (11 Dec). I follow 600k.
@@ -13,6 +14,7 @@ Open:
 Cost: 5.39 USD, 200017 tokens of context (get_session, 13:07 UTC); paid tools: none; pushes today: 5
 
 ## Log
+- 2026-12-11T13:19Z: Dinis, in this session: "yes, pass both to the maestro and use a new client"; asked for agents for gmail, calendar, contacts and chat .google.tool.sovereignweb.site (screenshot of the Gmail tool home page). Passed verbatim to cl-1.maestro: Google platform cell, tool-site agents, licence-round caching. Decision recorded: the user-store PoC uses a new OAuth client in sovereign-web-platform (Dinis creates it; I guide). Checked: gmail, calendar, chat, drive sites 200; contacts has no site or repository.
 - 2026-12-11T13:11Z: JML PASS on re-check (Site__Agent__JML 739b472). Notes met: checked commits recorded; recycle_by 650000 (600k mark, maestros alone at 700k).
 - 2026-12-11T13:10Z: Dinis asked what JML and ABP work can be cached for a new agent and how many tokens my review used. Measured first JML pass: 5.49 USD, 7.45M cache read, 0.48M cache write, 30k output (cl-1.jml result events). Note: notes/2026-12-11__licence-round-cost-and-caching.md. Answered his Google-store brief (notes/2026-12-11__google-as-user-store.md); asked: pass the cell request to cl-1.maestro? which project? new client in sovereign-web-platform?
 - 2026-12-11T13:09Z: JML review CONDITIONS (Site__Agent__JML ff8700e): P1 to P6 fixed here (role.md, setup.json, restart.md key step, records match title, cost line, Dinis's messages recorded). Dinis's brief received (13:08Z): Google OAuth sign-up with no backend, Drive app data folder as the user's key store, Sheets as the database, then vaults; asks for a Google platform cell.

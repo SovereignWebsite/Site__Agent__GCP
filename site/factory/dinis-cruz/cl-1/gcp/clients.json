@@ -1,0 +1,30 @@
+{
+  "about": "Account A's Google Cloud clients and decisions as cl-1.gcp records them. Public IDs only; secrets never. Account B's are in ../../cl-2/gcp/clients.json.",
+  "decisions": [
+    {
+      "what": "The Google-as-user-store proof of concept uses a new OAuth client in sovereign-web-platform (project 374618197906)",
+      "words": "\"yes, pass both to the maestro and use a new client\"",
+      "who": "Dinis Cruz",
+      "where": "cl-1.gcp's session",
+      "when": "2026-12-11T13:19Z"
+    }
+  ],
+  "planned": [
+    {
+      "name": "(to name)",
+      "project": "sovereign-web-platform",
+      "type": "Web application",
+      "origin": "to be given (depends on which project the PoC is for)",
+      "scopes": [
+        "openid",
+        "email",
+        "profile",
+        "https://www.googleapis.com/auth/drive.appdata",
+        "https://www.googleapis.com/auth/drive.file"
+      ],
+      "scope_class": "all non-sensitive (Google's Drive and Sheets scope pages, read 11 Dec)",
+      "state": "not created"
+    }
+  ],
+  "secrets": "never recorded"
+}
