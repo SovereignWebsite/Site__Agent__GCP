@@ -13,6 +13,7 @@ Open:
 Cost: 5.39 USD, 200017 tokens of context (get_session, 13:07 UTC); paid tools: none; pushes today: 5
 
 ## Log
+- 2026-12-11T13:12Z: Dinis asked what JML and ABP work can be cached for a new agent and how many tokens my review used. Measured first JML pass: 5.49 USD, 7.45M cache read, 0.48M cache write, 30k output (cl-1.jml result events). Note: notes/2026-12-11__licence-round-cost-and-caching.md. Answered his Google-store brief (notes/2026-12-11__google-as-user-store.md); asked: pass the cell request to cl-1.maestro? which project? new client in sovereign-web-platform?
 - 2026-12-11T13:09Z: JML review CONDITIONS (Site__Agent__JML ff8700e): P1 to P6 fixed here (role.md, setup.json, restart.md key step, records match title, cost line, Dinis's messages recorded). Dinis's brief received (13:08Z): Google OAuth sign-up with no backend, Drive app data folder as the user's key store, Sheets as the database, then vaults; asks for a Google platform cell.
 - 2026-12-11T13:05:10Z (approx., message after this record's first line): Dinis, in this session: learn the AWS Google sign-in, Gmail, Calendar and Email cell work; show licence and Agile Cell cards.
 - 2026-12-11T13:03:05Z and 13:02:46Z: Dinis's first two messages in this session (per cl-1.jml's read of the session).
