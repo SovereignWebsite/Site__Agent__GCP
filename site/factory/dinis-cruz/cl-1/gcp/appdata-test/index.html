@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://accounts.google.com/gsi/client; connect-src https://www.googleapis.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://accounts.google.com/gsi/client; connect-src https://www.googleapis.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/; img-src 'self'; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <title>App data test</title>
 <style>
 body{font:16px/1.5 system-ui,sans-serif;max-width:760px;margin:0 auto;padding:16px;background:#fbfaf7;color:#1d1d1b}
@@ -15,7 +15,7 @@ pre{background:#f0eee7;padding:10px;white-space:pre-wrap;word-break:break-word;f
 <body>
 <h1>Google app data folder: test</h1>
 <p>A test page for one question each: is the Drive application data folder shared by every OAuth client in a Google Cloud project, or kept per client? Does it count against the user's storage? Nothing leaves your browser except calls to Google; tokens stay in this page's memory and are gone when you close it. No cookies, no local storage.</p>
-<p>Not affiliated with or endorsed by Google.</p>
+<p><strong>A legitimate test run by the Sovereign Website team, for our own team first. Not affiliated with or endorsed by Google.</strong> It asks Google only for access to its own hidden app data folder, never your files, mail or contacts. <a href="mailto:agent@riskmandate.ai">Contact us</a>.</p>
 <ol>
 <li><button id="a">1. Client A: sign in and write a probe</button></li>
 <li><button id="b">2. Client B (same project): look for the probe</button></li>
