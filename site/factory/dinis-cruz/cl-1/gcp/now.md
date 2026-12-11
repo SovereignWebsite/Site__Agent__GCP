@@ -14,6 +14,7 @@ Open:
 Cost: 5.39 USD, 200017 tokens of context (get_session, 13:07 UTC); paid tools: none; pushes today: 5
 
 ## Log
+- 2026-12-11T13:20Z: Dinis asked whether the per-user, per-site private store is "Google application data". Answered: yes, the Drive application data folder; three facts the docs leave open recorded in notes/2026-12-11__google-as-user-store.md.
 - 2026-12-11T13:19Z: Dinis, in this session: "yes, pass both to the maestro and use a new client"; asked for agents for gmail, calendar, contacts and chat .google.tool.sovereignweb.site (screenshot of the Gmail tool home page). Passed verbatim to cl-1.maestro: Google platform cell, tool-site agents, licence-round caching. Decision recorded: the user-store PoC uses a new OAuth client in sovereign-web-platform (Dinis creates it; I guide). Checked: gmail, calendar, chat, drive sites 200; contacts has no site or repository.
 - 2026-12-11T13:11Z: JML PASS on re-check (Site__Agent__JML 739b472). Notes met: checked commits recorded; recycle_by 650000 (600k mark, maestros alone at 700k).
 - 2026-12-11T13:10Z: Dinis asked what JML and ABP work can be cached for a new agent and how many tokens my review used. Measured first JML pass: 5.49 USD, 7.45M cache read, 0.48M cache write, 30k output (cl-1.jml result events). Note: notes/2026-12-11__licence-round-cost-and-caching.md. Answered his Google-store brief (notes/2026-12-11__google-as-user-store.md); asked: pass the cell request to cl-1.maestro? which project? new client in sovereign-web-platform?

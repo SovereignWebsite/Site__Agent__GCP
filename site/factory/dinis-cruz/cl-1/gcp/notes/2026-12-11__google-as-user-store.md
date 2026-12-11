@@ -19,3 +19,9 @@ Basis: Dinis Cruz, in this session, ~13:08 UTC 11 Dec: Google OAuth to create us
 
 ## Proposed first PoC (to confirm with Dinis)
 A static page: sign in; request drive.appdata and drive.file on a button; create a key pair (WebCrypto), wrap the private key with a passkey PRF, write the blob to app data; create a sheet; write and read a row, one column encrypted; sign out and back in on another browser, unwrap and read.
+
+## Follow-up (13:20Z): what Google's docs do and do not say about the app data folder
+- Name: Google calls it the "application data folder" (appDataFolder), scope drive.appdata. "created per third-party app ... Only the application that created the data in the appDataFolder can access it."
+- Not stated anywhere read: whether "app" means the Cloud project or the OAuth client ID; whether its files count against the user's storage quota; where in Drive the user deletes it ("Users can also delete your app's data folder manually", but "can't be accessed using the Drive user interface").
+- Related: appProperties on any Drive file are "private to the requesting app" (max 30 per file per app).
+- So the first PoC step tests these: two clients in one project, write with one, read with the other; check storage quota before and after; find the delete path.
