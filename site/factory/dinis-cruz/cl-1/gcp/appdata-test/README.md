@@ -1,5 +1,7 @@
 # App data test (cl-1.gcp gen 1, 11 Dec 2026)
 
+**History copy.** The kept, published test is in SovereignWebsite/Site__Tool__Google__Appdata at /test/ (cl-1.google.tools). This copy matches its AD-2 fix (include_granted_scopes: false, from cl-1.security.semgrep).
+
 Answers, by trying it, what Google's docs leave open about the Drive application data folder (scope drive.appdata, non-sensitive):
 1. Is it shared by all OAuth clients in one Cloud project, or per client? (steps 1 to 3)
 2. Does it count against the user's storage quota? (step 4)
