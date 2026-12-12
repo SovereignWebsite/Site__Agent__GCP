@@ -94,5 +94,15 @@
       "source": "Dinis's screenshot in cl-1.google.conductor's session, ~21:57 UTC 12 Dec (relayed)",
       "to_check": "Drive and Sheets APIs enabled; Data access lists drive.appdata and drive.file and no other new scope; aws-platform and aws-platform-sign unchanged"
     }
-  ]
+  ],
+  "data_access": {
+    "project": "sovereign-web-platform",
+    "non_sensitive": [
+      "https://www.googleapis.com/auth/drive.appdata",
+      "https://www.googleapis.com/auth/drive.file"
+    ],
+    "sensitive": [],
+    "restricted": [],
+    "source": "Dinis's screenshot in cl-1.gcp's session, 12 Dec ~22:03 UTC, before Save"
+  }
 }
