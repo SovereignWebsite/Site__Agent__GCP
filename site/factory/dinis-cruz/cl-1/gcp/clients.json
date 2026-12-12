@@ -7,6 +7,13 @@
       "who": "Dinis Cruz",
       "where": "cl-1.gcp's session",
       "when": "2026-12-11T13:19Z"
+    },
+    {
+      "what": "The sovereign health check gets its own OAuth sign-in client",
+      "words": "as transcribed by cl-1.google.conductor",
+      "who": "Dinis Cruz",
+      "where": "cl-1.google.conductor's session (session_018yvwtLyoKnJyQtptKW6Nnv)",
+      "when": "2026-12-11 ~21:05 UTC (as cl-1.google.conductor records it)"
     }
   ],
   "planned": [
@@ -24,7 +31,38 @@
       ],
       "scope_class": "all non-sensitive (Google's Drive and Sheets scope pages, read 11 Dec)",
       "state": "not created"
+    },
+    {
+      "name": "health-check",
+      "site": "https://sovereignwebsite.github.io/Site__Template__Health-Check/ (demo)",
+      "draft": "AgileCell__Product__Health-Check dev docs/google-client-setup.md (5e6e641)",
+      "state": "not created",
+      "scopes": [
+        "openid",
+        "email",
+        "profile",
+        "https://www.googleapis.com/auth/drive.appdata",
+        "https://www.googleapis.com/auth/drive.file"
+      ]
     }
   ],
-  "secrets": "never recorded"
+  "secrets": "never recorded",
+  "answers": [
+    {
+      "asked_by": "cl-1.google.conductor gen 1",
+      "asked_at": "2026-12-12T00:11Z",
+      "answered_at": "2026-12-12T00:16Z",
+      "sources": [
+        "support.google.com/cloud/answer/13464018",
+        "support.google.com/cloud/answer/13464321",
+        "support.google.com/cloud/answer/13463073",
+        "developers.google.com/identity/protocols/oauth2/production-readiness/brand-verification",
+        "developers.google.com/identity/gsi/web/guides/get-google-api-clientid"
+      ],
+      "A_shared_origin": "Custom domain first. Origins are scheme plus host only (no path, no wildcard), so https://sovereignwebsite.github.io would let every SovereignWebsite project site use this client; and if app data turns out to be per project (untested, appdata test), any of them could read the user's key blob. Suggest a host under sovereignweb.site (name for Dinis and the cell), made by cl-1.infra.",
+      "B_github_io_authorised_domain": "Not answered by Google's pages. Authorised domains must list the top private domain of every origin and home, privacy and terms link, verified in Search Console by a project owner or editor; github.io is a public suffix, so sovereignwebsite.github.io would itself be the domain to verify. Adding it changes branding (saved as draft, needs verification and publishing). Avoided entirely by a sovereignweb.site host: that domain is already authorised and verified on sovereign-web-platform.",
+      "C_reverification": "Adding non-sensitive scopes (drive.appdata, drive.file): Google's pages require verification only for sensitive or restricted scopes ('If your app utilizes only non-sensitive scopes, it is not mandatory...'). But branding is per project: step 5 of the draft (home, privacy, terms for the health check) would replace the Sovereign Web Platform branding and 'your app will be required to complete brand verification again'. So either keep the project's branding (users see 'Sovereign Web Platform' and its links) or, recommended, give the health check its own Google Cloud project with its own branding; that also keeps its app data apart from aws-platform whatever the appdata test finds.",
+      "recommendation": "New project (e.g. sovereign-health-check) owned by Dinis, External, non-sensitive scopes only, own branding on a sovereignweb.site host; one Web client 'health-check' with that origin. Decision for Dinis."
+    }
+  ]
 }
