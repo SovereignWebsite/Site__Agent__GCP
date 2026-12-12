@@ -14,6 +14,7 @@ Open:
 Cost: 5.39 USD, 200017 tokens of context (get_session, 13:07 UTC); paid tools: none; pushes today: 5
 
 ## Log
+- 2026-12-12T22:19Z: Prepared the Gmail tool client steps (RiskMandate, Internal): notes/2026-12-12__gmail-tool-client-steps.md. Adding sovereignweb.site as authorised domain needs nothing first per Google's pages (no brand verification for Internal); Workspace API controls may need the client trusted or pinned to scopes.
 - 2026-12-12T22:14Z: cl-1.google.tools: semgrep finding AD-2 (low), token client lacked include_granted_scopes: false; fixed in the published copy (Site__Tool__Google__Appdata bbdc813). Matched in my history copy; README points to the published test.
 - 2026-12-12T22:05Z: Dinis asked if all is set for the health check. Google side done; checked the live site: config.js still mode demo, clientId empty; CSP script-src lacks accounts.google.com/gsi/client. Wiring is cl-1.google.conductor's.
 - 2026-12-12T22:04Z: Verification centre (Dinis's screenshot): branding verified and shown; data access 'Verification is not required since your app is not requesting any sensitive or restricted scopes.' health-check client marked ready in clients.json; learnings.md started; cl-1.google.conductor told.
