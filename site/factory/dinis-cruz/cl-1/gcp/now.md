@@ -14,6 +14,7 @@ Open:
 Cost: 5.39 USD, 200017 tokens of context (get_session, 13:07 UTC); paid tools: none; pushes today: 5
 
 ## Log
+- 2026-12-12T23:33Z: Calendar scopes from cl-1.google.tools: calendar.freebusy now, calendar.app.created for booking (classes not on Google's pages; check the padlock when adding). Drive confirmed a real redirect flow (origin plus /app/browse/). Recorded.
 - 2026-12-12T23:33Z: cl-1.google.drive: Sovereign Drive needs drive.file plus drive.metadata.readonly (restricted, for the whole-Drive access audit; no contents), drive later only on Dinis's ask; client with origin and redirect /app/browse/. Recorded in clients.json.
 - 2026-12-12T23:32Z: Dinis decided: 'Sovereign Mail, for Gmail'; one shared External project (agent@riskmandate.ai) for Mail, Drive and Calendar; hosts stay *.google.tool; Gmail scopes as the Email cell. Recorded in the guide and clients.json; open: shared app name, Drive and Calendar scopes.
 - 2026-12-12T23:29Z: Folded in the one-project option (agent@riskmandate.ai, External, one brand, one client per origin) and the Drive 'edition' naming; sent to cl-1.google.gmail and cl-1.google.drive (session_018yvwtQxAy7pDR8MnTgoam1). Noted: cl-1.google.conductor is now gen 2 (session_018yvwtQ1DEkQMk9eSaxSs2n).

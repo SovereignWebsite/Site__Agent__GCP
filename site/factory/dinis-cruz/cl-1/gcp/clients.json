@@ -69,11 +69,19 @@
             "drive later, only when Dinis asks for clean-up actions"
           ],
           "redirect": "https://drive.google.tool.sovereignweb.site/app/browse/",
-          "basis": "cl-1.google.drive, 12 Dec 23:33Z (Dinis in its session 23:00Z, CD-20261212-1: browse the whole Drive and 'understand who has access to what')"
+          "basis": "cl-1.google.drive, 12 Dec 23:33Z (Dinis in its session 23:00Z, CD-20261212-1: browse the whole Drive and 'understand who has access to what')",
+          "flow": "redirect (response_type=token, no Google script): origin and the exact redirect URI both needed"
         },
         {
           "site": "https://calendar.google.tool.sovereignweb.site",
-          "scopes": "to choose"
+          "scopes": [
+            "calendar.freebusy (now)",
+            "calendar.app.created (when booking is built)",
+            "fallback only on Dinis's ask: calendar.events.owned"
+          ],
+          "class": "not stated on Google's Calendar scope pages read 12 Dec; read the padlock in the Data access picker when adding",
+          "flow": "GIS token model, no redirect",
+          "basis": "cl-1.google.tools (Calendar keeper), 12 Dec 23:33Z"
         }
       ],
       "state": "not created",
