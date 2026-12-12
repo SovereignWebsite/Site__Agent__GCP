@@ -27,3 +27,8 @@ Scopes and verification are per project: one project's Data access list and revi
 1. Non-sensitive only in sovereign-web-platform; Gmail and the other Workspace scopes in RiskMandate (Internal) for now.
 2. The accounts that will use Gmail features are riskmandate.ai Workspace accounts (Internal refuses any other account, including personal Gmail).
 3. A third External project only when a Gmail feature must reach outside users.
+
+## Per-client mapping (asked by Dinis, 12 Dec ~21:58 UTC)
+- Not in Google Cloud: scopes are declared per project on Data access (support.google.com/cloud/answer/15549135); OAuth clients have no scope setting (answer/15549257). The list is declarative: "Using an unregistered scope ... will result in the user seeing the unverified app warning screen."
+- So each client's permissions are what its site's code requests (public, reviewable); the project is the hard boundary.
+- Per-client enforcement exists only in the Workspace admin console (App access control, by OAuth client ID: Trusted, Specific Google data, Limited, Blocked), for Workspace (riskmandate.ai) accounts.
