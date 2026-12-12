@@ -14,6 +14,7 @@ Open:
 Cost: 5.39 USD, 200017 tokens of context (get_session, 13:07 UTC); paid tools: none; pushes today: 5
 
 ## Log
+- 2026-12-12T22:04Z: Dinis's screenshots: Sheets and Slides API pages (button still loading, so enabled state not visible); Branding unchanged and 'verified and being shown to users' (Sovereign Web Platform, support agent@riskmandate.ai, logo). Asked for the Enabled APIs list and Verification centre to close.
 - 2026-12-12T22:02Z: Dinis's Data access screenshot (sovereign-web-platform): non-sensitive drive.appdata and drive.file; sensitive and restricted empty. Confirmed: Save. Then Sheets API, and checks of Branding and Verification centre.
 - 2026-12-12T22:01Z: Dinis's second screenshot: only drive.appdata and drive.file ticked (drive, docs and the other padlocked scopes unticked). Confirmed; next Update, then a screenshot of Data access before Save.
 - 2026-12-12T22:01Z: Dinis, in this session, screenshot of Data access 'Update selected scopes' (filter drive): ./auth/drive (padlock, restricted) ticked with drive.appdata and drive.file. Advised: untick ./auth/drive; keep drive.appdata and drive.file only (approved classes: non-sensitive only in sovereign-web-platform).

@@ -103,6 +103,12 @@
     ],
     "sensitive": [],
     "restricted": [],
-    "source": "Dinis's screenshot in cl-1.gcp's session, 12 Dec ~22:02 UTC, before Save"
-  }
+    "source": "Dinis's screenshot in cl-1.gcp's session, 12 Dec ~22:02 UTC, before Save",
+    "saved": "yes (Dinis, after 22:02 UTC); branding still verified and shown (screenshot 12 Dec)"
+  },
+  "apis_enabled_claimed": [
+    "Google Drive API",
+    "Google Sheets API",
+    "Google Slides API (Dinis, 12 Dec)"
+  ]
 }
