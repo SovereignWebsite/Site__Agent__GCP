@@ -14,6 +14,7 @@ Open:
 Cost: 5.39 USD, 200017 tokens of context (get_session, 13:07 UTC); paid tools: none; pushes today: 5
 
 ## Log
+- 2026-12-12T23:42Z: Dinis: "Sovereign Apps works, let's start the console steps". Recorded; guiding step 1 (Search Console: agent@riskmandate.ai as owner of sovereignweb.site) and step 2 (new project).
 - 2026-12-12T23:35Z: Re-checked Gmail privacy page after deploy 91016de: 'Gmail data stays in your browser.' present.
 - 2026-12-12T23:33Z: cl-1.google.gmail: privacy page carries the Limited Use statement and 'Gmail data stays in your browser'; pages say 'Sovereign Mail, for Gmail™' with attribution (1548823). Live check: Limited Use line present; the browser line not matched yet (wording or deploy pending).
 - 2026-12-12T23:33Z: Calendar scopes from cl-1.google.tools: calendar.freebusy now, calendar.app.created for booking (classes not on Google's pages; check the padlock when adding). Drive confirmed a real redirect flow (origin plus /app/browse/). Recorded.

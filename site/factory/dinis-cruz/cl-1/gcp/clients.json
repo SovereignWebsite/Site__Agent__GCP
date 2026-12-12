@@ -29,6 +29,13 @@
       "who": "Dinis Cruz",
       "where": "cl-1.gcp's session",
       "when": "2026-12-12 ~23:3x UTC"
+    },
+    {
+      "what": "Shared External project's consent-screen app name: Sovereign Apps",
+      "words": "\"Sovereign Apps works, let's start the console steps\"",
+      "who": "Dinis Cruz",
+      "where": "cl-1.gcp's session",
+      "when": "2026-12-12 ~23:36 UTC"
     }
   ],
   "planned": [
@@ -84,8 +91,9 @@
           "basis": "cl-1.google.tools (Calendar keeper), 12 Dec 23:33Z"
         }
       ],
-      "state": "not created",
-      "first": "agent@riskmandate.ai made an owner of the sovereignweb.site Search Console property"
+      "state": "console steps started (step 1: Search Console owner)",
+      "first": "agent@riskmandate.ai made an owner of the sovereignweb.site Search Console property",
+      "app_name": "Sovereign Apps"
     }
   ],
   "secrets": "never recorded",
