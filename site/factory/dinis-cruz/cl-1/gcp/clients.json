@@ -63,7 +63,13 @@
         },
         {
           "site": "https://drive.google.tool.sovereignweb.site",
-          "scopes": "drive.file (to confirm)"
+          "scopes": [
+            "drive.file (non-sensitive)",
+            "drive.metadata.readonly (restricted)",
+            "drive later, only when Dinis asks for clean-up actions"
+          ],
+          "redirect": "https://drive.google.tool.sovereignweb.site/app/browse/",
+          "basis": "cl-1.google.drive, 12 Dec 23:33Z (Dinis in its session 23:00Z, CD-20261212-1: browse the whole Drive and 'understand who has access to what')"
         },
         {
           "site": "https://calendar.google.tool.sovereignweb.site",
