@@ -14,6 +14,7 @@ Open:
 Cost: 5.39 USD, 200017 tokens of context (get_session, 13:07 UTC); paid tools: none; pushes today: 5
 
 ## Log
+- 2026-12-12T00:44Z: health check now at https://health-check.template.sovereignweb.site/ (home, privacy, terms 200); recorded as the client origin. Project still with Dinis (item 14).
 - 2026-12-12T00:13Z: cl-1.decisions (Site__Agent__Decisions, health-check-oauth-client-project): origin settled, a host under sovereignweb.site; project (reuse sovereign-web-platform or a new one) has no precedent, goes to Dinis as item 14 via cl-1.maestro, to be answered in this session. Tell cl-1.decisions when he answers.
 - 2026-12-12T00:12Z: cl-1.google.conductor asked three points on the health-check client (shared github.io origin, github.io as authorised domain, re-verification). Answered from Google's pages in clients.json: custom domain under sovereignweb.site first; github.io unresolved and avoidable; non-sensitive scopes need no verification, but branding is per project, so recommend a separate project for the health check (decision for Dinis).
 - 2026-12-11T22:01Z: cl-1.infra, on Dinis's yes in its session: Site__Agent__GCP fdf6af6 adds the compaction hook and puts the 600k rule in CLAUDE.md (open items 2 and 3 closed); IaC 6656dd6 moves Contacts to contacts.google.tool.sovereignweb.site (DNS apply, then certificate; cl-1.google.tools sets site/CNAME).

@@ -43,7 +43,9 @@
         "profile",
         "https://www.googleapis.com/auth/drive.appdata",
         "https://www.googleapis.com/auth/drive.file"
-      ]
+      ],
+      "origin": "https://health-check.template.sovereignweb.site (live, Site__Template__Health-Check b759b1a; home, /privacy/, /terms/ 200 at 00:44Z)",
+      "project": "open: Dinis's decision, item 14 (sovereign-web-platform or a new project; cl-1.gcp recommends new)"
     }
   ],
   "secrets": "never recorded",
