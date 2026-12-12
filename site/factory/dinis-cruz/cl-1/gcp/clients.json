@@ -14,6 +14,14 @@
       "who": "Dinis Cruz",
       "where": "cl-1.google.conductor's session (session_018yvwtLyoKnJyQtptKW6Nnv)",
       "when": "2026-12-11 ~21:05 UTC (as cl-1.google.conductor records it)"
+    },
+    {
+      "what": "No new project: the health check's own client goes in sovereign-web-platform; project branding unchanged",
+      "words": "\"let's use the projects we have at the moment, since the health care is just one of the many use cases we have, The key here, the way I'm thinking about this, is more to do with permissions to access Gmail access. So, for example, we're going to do something very similar for the CRM, right?\"",
+      "who": "Dinis Cruz",
+      "where": "cl-1.google.conductor's session (relayed verbatim)",
+      "when": "2026-12-12 ~21:20 UTC",
+      "closes": "decisions item 14 (health-check-oauth-client-project)"
     }
   ],
   "planned": [
@@ -45,7 +53,7 @@
         "https://www.googleapis.com/auth/drive.file"
       ],
       "origin": "https://health-check.template.sovereignweb.site (live, Site__Template__Health-Check b759b1a; home, /privacy/, /terms/ 200 at 00:44Z)",
-      "project": "open: Dinis's decision, item 14 (sovereign-web-platform or a new project; cl-1.gcp recommends new)"
+      "project": "sovereign-web-platform (decided 12 Dec ~21:20 UTC)"
     }
   ],
   "secrets": "never recorded",
@@ -66,5 +74,12 @@
       "C_reverification": "Adding non-sensitive scopes (drive.appdata, drive.file): Google's pages require verification only for sensitive or restricted scopes ('If your app utilizes only non-sensitive scopes, it is not mandatory...'). But branding is per project: step 5 of the draft (home, privacy, terms for the health check) would replace the Sovereign Web Platform branding and 'your app will be required to complete brand verification again'. So either keep the project's branding (users see 'Sovereign Web Platform' and its links) or, recommended, give the health check its own Google Cloud project with its own branding; that also keeps its app data apart from aws-platform whatever the appdata test finds.",
       "recommendation": "New project (e.g. sovereign-health-check) owned by Dinis, External, non-sensitive scopes only, own branding on a sovereignweb.site host; one Web client 'health-check' with that origin. Decision for Dinis."
     }
-  ]
+  ],
+  "permission_classes": {
+    "draft": "notes/2026-12-12__permission-classes.md",
+    "state": "draft for Dinis to confirm",
+    "sovereign-web-platform": "non-sensitive only (sign-in, drive.appdata, drive.file); External, production",
+    "RiskMandate (Internal)": "sensitive and restricted Workspace scopes (Gmail, Calendar, Contacts, Chat) for riskmandate.ai accounts",
+    "future External Gmail project": "only when a Gmail feature must serve users outside riskmandate.ai; restricted needs verification and a yearly security assessment (quote first)"
+  }
 }
