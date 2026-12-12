@@ -58,3 +58,11 @@ What follows from Google's rules (pages read 12 Dec):
 - External from a Workspace-owned project is allowed; Internal would limit it to riskmandate.ai again.
 Two projects (one per app) keep reviews independent and names separate; one project means one brand and one review. Recommendation: one project per product that needs restricted scopes (Sovereign Mail); Sovereign Drive in the same project only if it stays on drive.file, else its own. Dinis's choice.
 "Edition": "Sovereign Drive (Google Drive edition)" has the same problem as "Gmail Edition" (marks may not be combined into a product name or a website domain). Allowed on our pages: "Sovereign Drive, for Google Drive™" with the attribution line; consent-screen name without Google marks.
+
+## Decided by Dinis (2026-12-12T23:32Z, in cl-1.gcp's session)
+His words: "ok \"Sovereign Mail, for Gmail\" works. Yes, I think for now we should have a shared project for mail and drive because they're very equivalent. And actually, while you're there, add the calendar too. No, we should use the Gmail addresses like we're using right now because I think it's part of the flow, right? It's just good architecture, right? And the Gmail permission should start with the main ones, and well, actually, the ability to send, receive emails, create drafts, edit labels, all that jazz, right? The same ones that we have on the email cell."
+1. Wording: "Sovereign Mail, for Gmail™" on our pages (Google asks for the ™ and an attribution line).
+2. One new External project under agent@riskmandate.ai for Sovereign Mail, Sovereign Drive and Sovereign Calendar; one Web client per site.
+3. Hosts stay: gmail.google.tool.sovereignweb.site, drive.google.tool.sovereignweb.site, calendar.google.tool.sovereignweb.site (risk noted in sections 2 and the naming follow-up; accepted by Dinis).
+4. Gmail scopes as the Email cell: gmail.metadata, gmail.readonly, gmail.send, gmail.modify (restricted, except send: sensitive). Drafts and labels are covered by gmail.modify; gmail.compose not needed for now.
+Open: the consent-screen app name for the shared project (one brand, no Google marks, e.g. "Sovereign Apps"); Drive's scope (drive.file keeps Drive out of review); Calendar's scopes.

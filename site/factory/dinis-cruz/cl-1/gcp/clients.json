@@ -22,6 +22,13 @@
       "where": "cl-1.google.conductor's session (relayed verbatim)",
       "when": "2026-12-12 ~21:20 UTC",
       "closes": "decisions item 14 (health-check-oauth-client-project)"
+    },
+    {
+      "what": "One new External Google Cloud project under agent@riskmandate.ai for Sovereign Mail, Sovereign Drive and Sovereign Calendar; hosts stay *.google.tool.sovereignweb.site; Gmail scopes as the Email cell (metadata, readonly, send, modify); wording 'Sovereign Mail, for Gmail™'",
+      "words": "see notes/2026-12-12__gmail-external-project-guide.md, 'Decided by Dinis'",
+      "who": "Dinis Cruz",
+      "where": "cl-1.gcp's session",
+      "when": "2026-12-12 ~23:3x UTC"
     }
   ],
   "planned": [
@@ -39,6 +46,32 @@
       ],
       "scope_class": "all non-sensitive (Google's Drive and Sheets scope pages, read 11 Dec)",
       "state": "not created"
+    },
+    {
+      "name": "shared External project (name to choose)",
+      "owner": "agent@riskmandate.ai (RiskMandate Workspace)",
+      "audience": "External (Testing until verified)",
+      "clients": [
+        {
+          "site": "https://gmail.google.tool.sovereignweb.site",
+          "scopes": [
+            "gmail.metadata",
+            "gmail.readonly",
+            "gmail.send",
+            "gmail.modify"
+          ]
+        },
+        {
+          "site": "https://drive.google.tool.sovereignweb.site",
+          "scopes": "drive.file (to confirm)"
+        },
+        {
+          "site": "https://calendar.google.tool.sovereignweb.site",
+          "scopes": "to choose"
+        }
+      ],
+      "state": "not created",
+      "first": "agent@riskmandate.ai made an owner of the sovereignweb.site Search Console property"
     }
   ],
   "secrets": "never recorded",
