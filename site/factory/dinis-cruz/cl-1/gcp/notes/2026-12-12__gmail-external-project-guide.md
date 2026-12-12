@@ -1,0 +1,41 @@
+# Gmail tool on an External Google project: guide (cl-1.gcp gen 1, 12 Dec 2026)
+
+Basis: Dinis Cruz, in cl-1.google.gmail's session, ~23:00 UTC 12 Dec (relayed verbatim): "And I think we're going to have to create a new Google project, right? With access to this, which basically is going to ask for access to email and try to get it all kind of happening. Which, I would like this to also done with external, not just internal. So let's make this as professional as possible. And remember that the point here is not to replace, this is not a Google phishing thing. Is we make it clear this is not Google, but I want to make sure that we are able to access the Google stuff like we did with the email cell." This is the third, External project in the approved permission classes (notes/2026-12-12__permission-classes.md). Nothing here is done by an agent: Dinis clicks; I guide and check. Sources: Google's pages read 12 Dec (listed at the end).
+
+## 1. The scopes and what each costs in review
+| Scope | Class | Review |
+|---|---|---|
+| gmail.send | Sensitive | Sensitive-scope verification, "can take up to 10 days" |
+| gmail.metadata, gmail.readonly, gmail.modify, gmail.compose | Restricted | Restricted-scope verification, "can potentially take several weeks"; security assessment (see 4); re-verified every 12 months |
+
+Start with the fewest: gmail.send (sensitive) and gmail.metadata or gmail.readonly (restricted). Each extra restricted scope may need a fresh assessment.
+
+## 2. Names: the one thing to settle before any click
+Google's rules: the app name must "not use any Google product names" and the logo no Google icons or marks (support.google.com/cloud/answer/13804963); no statement suggesting "partnership with, sponsorship by ... or endorsement by Google" (API Terms 6c). Google's pages say nothing either way about a hostname containing "gmail" or "google", and Safe Browsing flags pages that "pretend to act, or look and feel, like a trusted entity".
+Recommendation:
+- App name without Google or Gmail, e.g. "Sovereign Mail" (Dinis's choice).
+- For the verified app, a neutral host as home page and JavaScript origin, e.g. mail.tool.sovereignweb.site (cl-1.infra), with the site's own name and "Not affiliated with Google" on every page. gmail.google.tool.sovereignweb.site can keep the demo and point to it. Keeping gmail.google.tool.sovereignweb.site as the verified home is possible (no rule against it found) but is the most likely point for a reviewer or Safe Browsing to object.
+
+## 3. Steps (Dinis, with screenshots)
+1. New project (e.g. "sovereign-mail"), owned by the Google account that owns sovereignweb.site in Search Console (the domain property, verified 7 Dec for sovereign-web-platform).
+2. Enable the Gmail API.
+3. Google Auth Platform > Branding: app name (no Google marks), support email agent@riskmandate.ai, logo (own mark), home page, privacy and terms on the chosen host, authorised domain sovereignweb.site. Brand verification: minutes if automated, 2 to 3 business days if manual; a compliant result must be published within 7 days.
+4. Audience: External. Stay in Testing until verified: up to 100 test users, a warning before they authorise, authorisations expire 7 days after consent (support.google.com/cloud/answer/15549945). Add the team's Google accounts as test users.
+5. Data access: add only the chosen Gmail scopes.
+6. Clients: Web application, origin the chosen host, no redirect (browser token model, include_granted_scopes false).
+7. Build and test with test users. Then submit for verification (Verification centre).
+
+## 4. Verification and the security assessment
+To submit: a justification per scope ("why more limited scopes aren't sufficient"); an English demo video on YouTube (Unlisted) showing the consent screen, the app name and the client ID; a privacy policy on the home page's domain that says how Google user data is accessed, used, stored and shared, plus the Limited Use statement ("The use of information received from Google Workspace scopes will adhere to the Google User Data Policy, including the Limited Use requirements"); Search Console domain ownership; brand verification first. The app type fits Google's allowed Gmail uses ("Built-in and web email clients ...").
+Security assessment (CASA, by an App Defense Alliance authorised lab; Google assigns level AL1 or AL2; yearly): the restricted-scope page ties it to apps that "store or transmit restricted scope data on servers" or can access data "from or through a third-party server". Our tool is browser only, so by that wording it should not apply, but two other Google pages state it for all restricted-scope apps and Google decides ("The Google Trust and Safety team will contact you"). Plan for it.
+Cost: no price is stated by Google, the Alliance or any lab page we could read. If Google requires it, a quote from a lab (e.g. Bishop Fox, DEKRA, NCC Group, Prescient Security, TAC Security) and Dinis's yes come first.
+
+## 5. What the site needs before submission
+Home page naming the app and saying it is not Google; privacy page with the Limited Use statement and "Gmail data stays in your browser and is never sent to our servers"; terms; a visible way to revoke access; the demo video.
+
+## Decisions for Dinis
+1. App name (without Google or Gmail).
+2. Host for the verified app: a neutral one (recommended) or gmail.google.tool.sovereignweb.site.
+3. Which restricted scopes to start with (metadata, readonly; modify and compose later?).
+
+Sources: developers.google.com/workspace/gmail/api/auth/scopes; .../production-readiness/restricted-scope-verification; .../sensitive-scope-verification; .../brand-verification; support.google.com/cloud/answer/13464325, 13465431, 13464321, 13804963, 15549945, 7454865; developers.google.com/terms/api-services-user-data-policy; developers.google.com/workspace/workspace-api-user-data-developer-policy; developers.google.com/terms; developers.google.com/search/docs/monitor-debug/security/social-engineering; appdefensealliance.dev/casa.
