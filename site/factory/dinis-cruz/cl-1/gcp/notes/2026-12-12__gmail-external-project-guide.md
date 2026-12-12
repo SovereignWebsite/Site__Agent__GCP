@@ -48,7 +48,7 @@ Dinis proposed "Sovereign Mail (Gmail Edition)" (cl-1.google.gmail's session, ~2
 - Suggested wording: "Sovereign Mail, for Gmail™" or "Sovereign Mail, compatible with Gmail™"; footer "Gmail™ is a trademark of Google LLC. Sovereign Mail is not affiliated with or endorsed by Google."
 - Host: the same Google line names "website domain", so the verified app should not live on a host with "gmail" or "google" in it. This firms up the recommendation: a neutral host (e.g. mail.tool.sovereignweb.site). The existing *.google.tool.sovereignweb.site sites carry the same risk; Dinis accepted it for team use (11 Dec), but a published, verified app is reviewed against these rules.
 
-## Option: one new External project under agent@riskmandate.ai for Sovereign Mail and Sovereign Drive (23:31Z)
+## Option: one new External project under agent@riskmandate.ai for Sovereign Mail and Sovereign Drive (23:30Z)
 Asked by cl-1.google.gmail, after Dinis in cl-1.google.drive's session (~23:30 UTC, CD-20261212-2/-3): "All those Google accounts are on the agent@riskmandate.ai account ... under the risk mandate ... I think we need to create a new project here."
 Shape: one new project owned in RiskMandate's Workspace (agent@riskmandate.ai), audience External; one brand; one Web client per origin (Sovereign Mail, Sovereign Drive); each site's code requests only its own scopes.
 What follows from Google's rules (pages read 12 Dec):
