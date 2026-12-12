@@ -7,6 +7,7 @@
   var UPLOAD = 'https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart&fields=id,name,size';
   var tokens = {};
   var probeName = null;
+  var created = []; // ids of files this page wrote; step 5 deletes only these
   var out = document.getElementById('out');
   function log(s, cls) {
     var line = document.createElement('div');
@@ -49,7 +50,8 @@
     var meta = JSON.stringify({ name: name, parents: ['appDataFolder'] });
     var payload = '--' + b + '\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n' + meta +
       '\r\n--' + b + '\r\nContent-Type: application/octet-stream\r\n\r\n' + body + '\r\n--' + b + '--';
-    return call(k, UPLOAD, { method: 'POST', headers: { 'Content-Type': 'multipart/related; boundary=' + b }, body: payload });
+    return call(k, UPLOAD, { method: 'POST', headers: { 'Content-Type': 'multipart/related; boundary=' + b }, body: payload })
+      .then(function (f) { if (k === 'A' && f.id) created.push(f.id); return f; });
   }
   function list(k) {
     return call(k, API + '/files?spaces=appDataFolder&fields=files(id,name,size,createdTime)&pageSize=100').then(function (j) { return j.files || []; });
@@ -94,10 +96,12 @@
       });
   });
   run('x', function () {
-    return list('A').then(function (fs) {
-      return Promise.all(fs.map(function (f) { return call('A', API + '/files/' + f.id, { method: 'DELETE' }); })).then(function () {
-        log('client A deleted ' + fs.length + ' file(s) from its app data folder');
-      });
+    // Deletes only the files this page wrote in this visit, never anything else in the folder.
+    var ids = created.slice();
+    if (!ids.length) { log('nothing to delete: this page has written no files in this visit'); return Promise.resolve(); }
+    return Promise.all(ids.map(function (id) { return call('A', API + '/files/' + id, { method: 'DELETE' }); })).then(function () {
+      created = created.filter(function (id) { return ids.indexOf(id) < 0; });
+      log('client A deleted the ' + ids.length + ' file(s) this page wrote');
     });
   });
 })();

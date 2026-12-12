@@ -111,5 +111,11 @@
     "Google Drive API",
     "Google Sheets API",
     "Google Slides API (Dinis, 12 Dec)"
+  ],
+  "notes_for_later": [
+    {
+      "what": "Drive site Picker API key: when made, restrict it to the site's HTTP referrer (https://drive.google.tool.sovereignweb.site/*) and to the Google Picker API only",
+      "source": "cl-1.google.drive finding DR1-L2, via cl-1.google.conductor, 12 Dec"
+    }
   ]
 }
