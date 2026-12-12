@@ -55,7 +55,7 @@
       "state": "not created"
     },
     {
-      "name": "shared External project (name to choose)",
+      "name": "shared External project sovereign-apps",
       "owner": "agent@riskmandate.ai (RiskMandate Workspace)",
       "audience": "External (Testing until verified)",
       "clients": [
@@ -91,9 +91,10 @@
           "basis": "cl-1.google.tools (Calendar keeper), 12 Dec 23:33Z"
         }
       ],
-      "state": "console steps started (step 1: Search Console owner)",
+      "state": "project created 12 Dec; APIs and Google Auth Platform next",
       "first": "agent@riskmandate.ai made an owner of the sovereignweb.site Search Console property",
-      "app_name": "Sovereign Apps"
+      "app_name": "Sovereign Apps",
+      "project_id": "sovereign-apps"
     }
   ],
   "secrets": "never recorded",

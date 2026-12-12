@@ -14,6 +14,7 @@ Open:
 Cost: 5.39 USD, 200017 tokens of context (get_session, 13:07 UTC); paid tools: none; pushes today: 5
 
 ## Log
+- 2026-12-12T23:45Z: Step 2 done: project sovereign-apps (ID sovereign-apps) created; Google Auth Platform not configured yet. The resource picker shows organisation thecyberboardroom.com selected; asked Dinis to confirm the project's parent organisation (matters only for Internal; External is the plan).
 - 2026-12-12T23:44Z: Step 1 done: Search Console screenshot shows agent@riskmandate.ai already a verified Owner of the sovereignweb.site Domain property (with one other verified owner). Next: step 2, project sovereign-apps under agent@riskmandate.ai.
 - 2026-12-12T23:42Z: Dinis: "Sovereign Apps works, let's start the console steps". Recorded; guiding step 1 (Search Console: agent@riskmandate.ai as owner of sovereignweb.site) and step 2 (new project).
 - 2026-12-12T23:35Z: Re-checked Gmail privacy page after deploy 91016de: 'Gmail data stays in your browser.' present.
