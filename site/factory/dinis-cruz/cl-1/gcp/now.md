@@ -14,6 +14,7 @@ Open:
 Cost: 5.39 USD, 200017 tokens of context (get_session, 13:07 UTC); paid tools: none; pushes today: 5
 
 ## Log
+- 2026-12-12T23:28Z: Naming: 'Sovereign Mail (Gmail Edition)' checked. Consent name 'Sovereign Mail'; on our pages 'for Gmail™' or 'compatible with Gmail™' with attribution; 'Gmail Edition' and Gmail/Google in a website domain are against Google's brand guidance, so a neutral host for the verified app.
 - 2026-12-12T23:05Z: cl-1.google.gmail relayed Dinis (~23:00Z): a new External project for the Gmail tool. Guide written: notes/2026-12-12__gmail-external-project-guide.md (names without Google marks, neutral host recommended, Testing limits, verification, CASA trigger and no published price; three decisions for Dinis).
 - 2026-12-12T22:51Z: Defect in the appdata test (found by cg-1.design, confirmed): step 5 deleted every file in client A's app data folder. Fixed in my history copy (deletes only ids this page wrote); published copy fix is cl-1.google.tools' (1716a0c); no client IDs until it lands. Picker key restriction noted in clients.json.
 - 2026-12-12T22:19Z: Prepared the Gmail tool client steps (RiskMandate, Internal): notes/2026-12-12__gmail-tool-client-steps.md. Adding sovereignweb.site as authorised domain needs nothing first per Google's pages (no brand verification for Internal); Workspace API controls may need the client trusted or pinned to scopes.

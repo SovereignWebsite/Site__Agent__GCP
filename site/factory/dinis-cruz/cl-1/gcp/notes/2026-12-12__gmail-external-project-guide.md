@@ -39,3 +39,11 @@ Home page naming the app and saying it is not Google; privacy page with the Limi
 3. Which restricted scopes to start with (metadata, readonly; modify and compose later?).
 
 Sources: developers.google.com/workspace/gmail/api/auth/scopes; .../production-readiness/restricted-scope-verification; .../sensitive-scope-verification; .../brand-verification; support.google.com/cloud/answer/13464325, 13465431, 13464321, 13804963, 15549945, 7454865; developers.google.com/terms/api-services-user-data-policy; developers.google.com/workspace/workspace-api-user-data-developer-policy; developers.google.com/terms; developers.google.com/search/docs/monitor-debug/security/social-engineering; appdefensealliance.dev/casa.
+
+## Naming follow-up (23:28Z): "Sovereign Mail (Gmail Edition)"
+Dinis proposed "Sovereign Mail (Gmail Edition)" (cl-1.google.gmail's session, ~23:27 UTC). Google's pages (read 12 Dec):
+- Consent screen: "not use any Google product names as part of your name" (support.google.com/cloud/answer/13804963). So the app name there is "Sovereign Mail".
+- On our own pages, the form Google allows: "for", "for use with" or "compatible with" before the mark, with ™: "for Gmail™" (developers.google.com/workspace/marketplace/terms/branding), plus attribution, e.g. "Gmail™ is a trademark of Google LLC." Use the mark as an adjective only.
+- Not allowed: putting the mark in our product name or combining it ("Don't use, incorporate, or combine any of our trademarks ... into your brand name, product name, business name, trade name, website domain, or slogan", about.google/brand-resource-center/guidance/). "Gmail Edition" is a combination; "works with Gmail" is not in Google's list.
+- Suggested wording: "Sovereign Mail, for Gmail™" or "Sovereign Mail, compatible with Gmail™"; footer "Gmail™ is a trademark of Google LLC. Sovereign Mail is not affiliated with or endorsed by Google."
+- Host: the same Google line names "website domain", so the verified app should not live on a host with "gmail" or "google" in it. This firms up the recommendation: a neutral host (e.g. mail.tool.sovereignweb.site). The existing *.google.tool.sovereignweb.site sites carry the same risk; Dinis accepted it for team use (11 Dec), but a published, verified app is reviewed against these rules.
