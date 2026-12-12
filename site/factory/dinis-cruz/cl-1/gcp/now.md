@@ -14,6 +14,7 @@ Open:
 Cost: 5.39 USD, 200017 tokens of context (get_session, 13:07 UTC); paid tools: none; pushes today: 5
 
 ## Log
+- 2026-12-12T23:35Z: Re-checked Gmail privacy page after deploy 91016de: 'Gmail data stays in your browser.' present.
 - 2026-12-12T23:33Z: cl-1.google.gmail: privacy page carries the Limited Use statement and 'Gmail data stays in your browser'; pages say 'Sovereign Mail, for Gmail™' with attribution (1548823). Live check: Limited Use line present; the browser line not matched yet (wording or deploy pending).
 - 2026-12-12T23:33Z: Calendar scopes from cl-1.google.tools: calendar.freebusy now, calendar.app.created for booking (classes not on Google's pages; check the padlock when adding). Drive confirmed a real redirect flow (origin plus /app/browse/). Recorded.
 - 2026-12-12T23:33Z: cl-1.google.drive: Sovereign Drive needs drive.file plus drive.metadata.readonly (restricted, for the whole-Drive access audit; no contents), drive later only on Dinis's ask; client with origin and redirect /app/browse/. Recorded in clients.json.
