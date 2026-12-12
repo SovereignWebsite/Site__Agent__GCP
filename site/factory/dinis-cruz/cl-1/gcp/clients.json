@@ -77,9 +77,15 @@
   ],
   "permission_classes": {
     "draft": "notes/2026-12-12__permission-classes.md",
-    "state": "draft for Dinis to confirm",
+    "state": "decided",
     "sovereign-web-platform": "non-sensitive only (sign-in, drive.appdata, drive.file); External, production",
     "RiskMandate (Internal)": "sensitive and restricted Workspace scopes (Gmail, Calendar, Contacts, Chat) for riskmandate.ai accounts",
-    "future External Gmail project": "only when a Gmail feature must serve users outside riskmandate.ai; restricted needs verification and a yearly security assessment (quote first)"
+    "future External Gmail project": "only when a Gmail feature must serve users outside riskmandate.ai; restricted needs verification and a yearly security assessment (quote first)",
+    "decided": {
+      "words": "\"yes, approve the permission classes as drafted\"",
+      "who": "Dinis Cruz",
+      "where": "cl-1.google.conductor's session (relayed verbatim)",
+      "when": "2026-12-12 ~21:24 UTC"
+    }
   }
 }

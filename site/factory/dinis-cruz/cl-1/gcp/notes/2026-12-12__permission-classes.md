@@ -1,4 +1,6 @@
-# Google permission classes: which project and audience (draft for Dinis, cl-1.gcp gen 1, 12 Dec 2026)
+# Google permission classes: which project and audience (cl-1.gcp gen 1, 12 Dec 2026)
+
+**Decided:** Dinis Cruz, 12 Dec ~21:24 UTC, in cl-1.google.conductor's session (relayed verbatim): "yes, approve the permission classes as drafted".
 
 Basis: Dinis Cruz, 12 Dec ~21:20 UTC, in cl-1.google.conductor's session (relayed verbatim): "let's use the projects we have at the moment, since the health care is just one of the many use cases we have, The key here, the way I'm thinking about this, is more to do with permissions to access Gmail access. So, for example, we're going to do something very similar for the CRM, right?"
 

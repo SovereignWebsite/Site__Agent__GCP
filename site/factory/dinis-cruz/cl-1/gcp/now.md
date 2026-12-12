@@ -14,6 +14,7 @@ Open:
 Cost: 5.39 USD, 200017 tokens of context (get_session, 13:07 UTC); paid tools: none; pushes today: 5
 
 ## Log
+- 2026-12-12T21:37Z: Dinis approved the permission classes as drafted (cl-1.google.conductor's session, ~21:24 UTC, relayed verbatim). Recorded as decided in clients.json and the note.
 - 2026-12-12T21:20Z: Dinis answered item 14 in cl-1.google.conductor's session (relayed verbatim): use the existing projects; health-check client in sovereign-web-platform, branding unchanged. Drafted the permission classes for him to confirm: notes/2026-12-12__permission-classes.md (non-sensitive in sovereign-web-platform; Gmail and other Workspace scopes in RiskMandate Internal; a third External project only for public Gmail features).
 - 2026-12-12T00:44Z: health check now at https://health-check.template.sovereignweb.site/ (home, privacy, terms 200); recorded as the client origin. Project still with Dinis (item 14).
 - 2026-12-12T00:13Z: cl-1.decisions (Site__Agent__Decisions, health-check-oauth-client-project): origin settled, a host under sovereignweb.site; project (reuse sovereign-web-platform or a new one) has no precedent, goes to Dinis as item 14 via cl-1.maestro, to be answered in this session. Tell cl-1.decisions when he answers.
