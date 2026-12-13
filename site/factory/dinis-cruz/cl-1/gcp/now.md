@@ -14,6 +14,7 @@ Open:
 Cost: 5.39 USD, 200017 tokens of context (get_session, 13:07 UTC); paid tools: none; pushes today: 5
 
 ## Log
+- 2026-12-13T01:11Z: Sovereign Mail client ID live (Gmail dev c93b88f); /app/mailbox/ ready for Dinis's first test sign-in.
 - 2026-12-13T01:10Z: Dinis added 3 test users on sovereign-apps (3/100; accounts not recorded here) and asked whether to publish. Advised: not yet; stay in Testing until first sign-ins work on all three sites and the verification pack (branding links, logo, justifications, demo videos) is ready.
 - 2026-12-13T01:10Z: cl-1.google.tools set the Calendar client ID (branch google-tools/calendar-client-id ff736d3) and asked who the test users are: none yet; asked it not to name accounts on the public page. Context 581k (get_session); cost 43.18 USD.
 - 2026-12-13T01:09Z: Three clients created by Dinis in sovereign-apps (number 156007469166): sovereign-mail, sovereign-drive, sovereign-calendar; IDs recorded in clients.json and sent to the keepers.
