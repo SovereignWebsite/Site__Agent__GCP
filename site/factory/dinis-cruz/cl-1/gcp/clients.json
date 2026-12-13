@@ -194,13 +194,15 @@
       "privacy": "https://gmail.google.tool.sovereignweb.site/apps/privacy/",
       "terms": "https://gmail.google.tool.sovereignweb.site/apps/terms/",
       "authorised_domain": "sovereignweb.site",
-      "logo": "logo/sovereign-apps-120.png (upload optional; triggers brand verification before publishing)"
+      "logo": "uploaded 13 Dec (logo/sovereign-apps-120.png); brand verification needed before publishing",
+      "links_set": "yes, 13 Dec (Dinis's screenshot)"
     },
     "apis": [
       "Gmail API",
       "Google Drive API",
       "Google Calendar API"
     ],
-    "next": "test users; first sign-ins in Testing; then verification submission (justifications, demo video), security assessment only if Google asks (quote first)"
+    "next": "test users; first sign-ins in Testing; then verification submission (justifications, demo video), security assessment only if Google asks (quote first)",
+    "test_users": "3 added 13 Dec (names not recorded here)"
   }
 }
