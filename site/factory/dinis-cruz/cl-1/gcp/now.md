@@ -14,6 +14,7 @@ Open:
 Cost: 5.39 USD, 200017 tokens of context (get_session, 13:07 UTC); paid tools: none; pushes today: 5
 
 ## Log
+- 2026-12-13T01:04Z: Logo made at Dinis's ask: logo/sovereign-apps-120.png (consent screen), -512.png and .svg.
 - 2026-12-13T00:57Z: Shared Sovereign Apps home, privacy and terms live on the Gmail site (/apps/, 9790de4); checked; recorded in clients.json for Branding.
 - 2026-12-13T00:54Z: Steps 3 and 4 done: Gmail, Drive, Calendar APIs enabled (Dinis); Google Auth Platform set up, Audience External, Testing, 0/100 users. Next: test users, authorised domain, scopes, clients; a shared Sovereign Apps home, privacy and terms page requested from cl-1.google.conductor for publishing later.
 - 2026-12-12T23:45Z: Step 2 done: project sovereign-apps (ID sovereign-apps) created; Google Auth Platform not configured yet. The resource picker shows organisation thecyberboardroom.com selected; asked Dinis to confirm the project's parent organisation (matters only for Internal; External is the plan).
