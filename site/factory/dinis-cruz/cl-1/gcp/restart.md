@@ -11,6 +11,9 @@ Read this first at every start, recycle or compaction. Then now.md (newest first
 - ♻️ 2026-12-13T01:12Z: 596k context; hand-over complete; successor asked of cl-1.maestro.
 - Open: first sign-ins in Testing (keepers); Branding links and logo on sovereign-apps before verification; verification submission later (justifications, demo videos); security assessment only if Google asks (lab quote and Dinis's yes first); calendar.app.created when booking is ready; Picker key restriction for Drive; the Enabled APIs list on sovereign-web-platform not yet seen.
 
+## Gen 2 (2026-12-13T01:15Z)
+- Session https://claude.ai/code/session_018yvwtR219hqQ9guepxWCxL; key in place at site/keys/cl-1.gcp.json (f53a87b), gen 1 key retired. Conductor is gen 3 (session_018yvwtPidqe2jCkk93yQXzA). Live items: now.md Open.
+
 ## Every turn
 - date -u for every time; get_session for context_usage and cost (now.md cost line).
 - ♻️ and a hand-over here at 600k (Site__Agent__Maestro CLAUDE.md, 11 Dec).

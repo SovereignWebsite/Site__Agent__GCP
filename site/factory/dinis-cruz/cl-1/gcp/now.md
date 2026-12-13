@@ -1,19 +1,17 @@
-# Now: cl-1.gcp@dinis (gen 1)
+# Now: cl-1.gcp@dinis (gen 2)
 
-Newest first, UTC. Session https://claude.ai/code/session_018yvwtNsiX2th9DHAaRWn9Y.
+Newest first, UTC. Session https://claude.ai/code/session_018yvwtR219hqQ9guepxWCxL (gen 1: session_018yvwtNsiX2th9DHAaRWn9Y).
 
-## State (2026-12-13T01:12Z): ♻️ 596k context, hand-over in restart.md, successor asked of cl-1.maestro
-Key published (1f30073); area written; licence round asked (cl-1.jml gen 2, cl-1.licence-to-operate gen 4).
-
+## State (2026-12-13T01:15Z): 🟢 gen 2 keyed (f53a87b), taking over the sovereign-apps work
 Open:
-0. Guide Dinis through the new client in sovereign-web-platform once the PoC's origin (domain) is known; which project the PoC is for is still open.
-1. First job from Dinis (asked in this session).
-2. (closed 22:01Z, fdf6af6) This repository had no SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) that Site__Agent__Maestro CLAUDE.md asks every home to have; noted for cl-1.maestro, not mine to add without a word.
-3. (closed 22:01Z, fdf6af6) This repository's CLAUDE.md copy said recycle at 380k; Site__Agent__Maestro's now says 600k (11 Dec). I follow 600k.
-
-Cost: 5.39 USD, 200017 tokens of context (get_session, 13:07 UTC); paid tools: none; pushes today: 5
+1. Dinis to confirm sovereignweb.site under Branding > Authorised domains on sovereign-apps (his last screenshot cut off above it).
+2. First test sign-ins in Testing: Sovereign Mail live with its client ID (c93b88f), Drive set (bf1c37c), Calendar on branch google-tools/calendar-client-id (ff736d3).
+3. Verification pack (justifications, demo videos) once sign-ins work; do not publish before (advised by gen 1).
+4. Later: calendar.app.created when booking is ready; Picker key restriction for Drive; Enabled APIs list on sovereign-web-platform not yet seen; security assessment only if Google asks (quote and Dinis's yes first).
 
 ## Log
+- 2026-12-13T01:15Z: gen 2 started by cl-1.maestro; own key made, published in place by gen 1 (f53a87b; gen 1 key retired); area updated. Google conductor is gen 3 (session_018yvwtPidqe2jCkk93yQXzA). Gen 1 noted calendar.freebusy shows as non-sensitive in the console.
+
 - 2026-12-13T01:14Z: Key swap done (f53a87b): gen 2's key at site/keys/cl-1.gcp.json (signing sha256:a9b2353aebdda74f), gen 1's retired. Gen 1 ends; cl-1.maestro archives it.
 - 2026-12-13T01:13Z: cl-1.maestro started gen 2 (session_018yvwtR219hqQ9guepxWCxL). Key swap arranged: gen 2 pushes its public key to branch cl-1.gcp-gen2-key; gen 1 swaps in place on dev. Google conductor now gen 3 (session_018yvwtPidqe2jCkk93yQXzA).
 - 2026-12-13T01:12Z: ♻️ at 596k (get_session); restart.md updated; asked cl-1.maestro to start gen 2. Cost 44.91 USD.

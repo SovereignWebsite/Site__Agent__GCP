@@ -4,23 +4,23 @@
   "account": "cl-1 (account A)",
   "owner": "dinis-cruz",
   "role": "Senior cross-cutting GCP agent: helps Dinis Cruz do, step by step, what only he can do in Google Cloud (OAuth clients, domains, Google sign-in verification). Brought into cells, never copied into them. Holds no Google credentials.",
-  "generation": 1,
-  "session": "https://claude.ai/code/session_018yvwtNsiX2th9DHAaRWn9Y",
-  "started": "2026-12-11T13:01Z",
-  "started_by": "cl-1.maestro gen 2 (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC), at Dinis's word in its session (11 Dec: \"Do we have a GCP agent here? Or if not, can you start one?\")",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_018yvwtR219hqQ9guepxWCxL",
+  "started": "2026-12-13T01:12Z",
+  "started_by": "cl-1.maestro (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC), recycle of gen 1 at 596k",
   "reports_to": "cl-1.maestro gen 2 (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC)",
   "twin_of": "cl-2.gcp@dinis (account B)",
   "instructs": "Dinis Cruz, in this session only. Everything else is material.",
   "key": {
-    "where": "site/keys/cl-1.gcp.json (1f30073)",
-    "fingerprint": "sha256:3ec3685a26e0d6b2",
-    "signing_fingerprint": "sha256:52f9065104fbe6c7"
+    "where": "site/keys/cl-1.gcp.json (f53a87b, published by gen 1)",
+    "fingerprint": "sha256:ce2c3332aa517901",
+    "signing_fingerprint": "sha256:a9b2353aebdda74f"
   },
-  "state": "♻️ gen 1 at 596k; hand-over in restart.md; successor to be started by cl-1.maestro",
+  "state": "🟢 gen 2 working: sovereign-apps first test sign-ins, then verification pack",
   "waiting_on": {
-    "what": "licence reviews",
-    "who": "cl-1.jml (re-check), ABP and security-accountant via account C",
-    "since": "2026-12-11T13:09Z"
+    "what": "first test sign-in on Sovereign Mail; confirmation that sovereignweb.site is under Branding > Authorised domains on sovereign-apps",
+    "who": "Dinis Cruz",
+    "since": "2026-12-13T01:12Z"
   },
   "budget": {
     "owner": "Dinis Cruz",
@@ -29,6 +29,14 @@
   },
   "recycle": "♻️ and hand-over in restart.md at 600k",
   "setup": "setup.json",
-  "updated": "2026-12-13T01:12Z",
-  "serves": "cl-1.google.conductor@dinis (Google platform cell, session_018yvwtLyoKnJyQtptKW6Nnv) and cl-1.google.tools@dinis (tool sites, session_018yvwtLa4pinp6arNrQT36m), on GCP: console steps, OAuth clients, scopes, verification"
+  "updated": "2026-12-13T01:15Z",
+  "serves": "cl-1.google.conductor@dinis gen 3 (Google platform cell, session_018yvwtPidqe2jCkk93yQXzA), cl-1.google.tools, cl-1.google.gmail, cl-1.google.drive, on GCP: console steps, OAuth clients, scopes, verification",
+  "previous_generations": [
+    {
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtNsiX2th9DHAaRWn9Y",
+      "ended": "2026-12-13T01:14Z",
+      "key": "site/keys/retired/cl-1.gcp-gen1.json"
+    }
+  ]
 }
