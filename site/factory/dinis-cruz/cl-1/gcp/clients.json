@@ -53,71 +53,6 @@
       ],
       "scope_class": "all non-sensitive (Google's Drive and Sheets scope pages, read 11 Dec)",
       "state": "not created"
-    },
-    {
-      "name": "shared External project sovereign-apps",
-      "owner": "agent@riskmandate.ai (RiskMandate Workspace)",
-      "audience": "External (Testing until verified)",
-      "clients": [
-        {
-          "site": "https://gmail.google.tool.sovereignweb.site",
-          "scopes": [
-            "gmail.metadata",
-            "gmail.readonly",
-            "gmail.send",
-            "gmail.modify"
-          ]
-        },
-        {
-          "site": "https://drive.google.tool.sovereignweb.site",
-          "scopes": [
-            "drive.file (non-sensitive)",
-            "drive.metadata.readonly (restricted)",
-            "drive later, only when Dinis asks for clean-up actions"
-          ],
-          "redirect": "https://drive.google.tool.sovereignweb.site/app/browse/",
-          "basis": "cl-1.google.drive, 12 Dec 23:33Z (Dinis in its session 23:00Z, CD-20261212-1: browse the whole Drive and 'understand who has access to what')",
-          "flow": "redirect (response_type=token, no Google script): origin and the exact redirect URI both needed"
-        },
-        {
-          "site": "https://calendar.google.tool.sovereignweb.site",
-          "scopes": [
-            "calendar.freebusy (now)",
-            "calendar.app.created (when booking is built)",
-            "fallback only on Dinis's ask: calendar.events.owned"
-          ],
-          "class": "not stated on Google's Calendar scope pages read 12 Dec; read the padlock in the Data access picker when adding",
-          "flow": "GIS token model, no redirect",
-          "basis": "cl-1.google.tools (Calendar keeper), 12 Dec 23:33Z"
-        }
-      ],
-      "state": "project created 12 Dec; APIs and Google Auth Platform next",
-      "first": "agent@riskmandate.ai made an owner of the sovereignweb.site Search Console property",
-      "app_name": "Sovereign Apps",
-      "project_id": "sovereign-apps",
-      "branding_links": {
-        "home": "https://gmail.google.tool.sovereignweb.site/apps/",
-        "privacy": "https://gmail.google.tool.sovereignweb.site/apps/privacy/",
-        "terms": "https://gmail.google.tool.sovereignweb.site/apps/terms/",
-        "source": "cl-1.google.gmail, Gmail dev 9790de4, 13 Dec 00:57Z"
-      },
-      "data_access": {
-        "non_sensitive": [
-          "calendar.freebusy",
-          "drive.file"
-        ],
-        "sensitive": [
-          "gmail.send"
-        ],
-        "restricted": [
-          "drive.metadata.readonly",
-          "gmail.modify",
-          "gmail.metadata",
-          "gmail.readonly"
-        ],
-        "source": "Dinis's screenshot, 13 Dec ~01:0x UTC, before Save",
-        "note": "calendar.freebusy shown by the console as non-sensitive; gmail.readonly listed with API 'Google Drive API' (console label only)"
-      }
     }
   ],
   "secrets": "never recorded",
@@ -173,6 +108,57 @@
       "source": "Dinis's screenshot in cl-1.google.conductor's session, ~21:57 UTC 12 Dec (relayed)",
       "state": "ready (12 Dec): Data access non-sensitive only (drive.appdata, drive.file); branding still verified and shown; Verification centre: 'Verification is not required since your app is not requesting any sensitive or restricted scopes.'",
       "open": "Enabled APIs list not yet seen (Dinis says Drive, Sheets, Slides are on)"
+    },
+    {
+      "name": "sovereign-mail",
+      "project": "sovereign-apps (project number 156007469166; External, Testing; consent screen 'Sovereign Apps')",
+      "type": "Web application",
+      "created": "2026-12-13",
+      "client_id": "156007469166-cjrampru5mprlba8tnqatl0jr0jc7d50.apps.googleusercontent.com",
+      "authorised_javascript_origins": [
+        "https://gmail.google.tool.sovereignweb.site"
+      ],
+      "redirect_uris": [],
+      "scopes": [
+        "gmail.metadata",
+        "gmail.readonly",
+        "gmail.modify",
+        "gmail.send"
+      ],
+      "source": "Dinis, in cl-1.gcp's session, 2026-12-13T01:09Z"
+    },
+    {
+      "name": "sovereign-drive",
+      "project": "sovereign-apps (project number 156007469166; External, Testing; consent screen 'Sovereign Apps')",
+      "type": "Web application",
+      "created": "2026-12-13",
+      "client_id": "156007469166-mu8j47mcqgm8159ajni4s2uchocf9v97.apps.googleusercontent.com",
+      "authorised_javascript_origins": [
+        "https://drive.google.tool.sovereignweb.site"
+      ],
+      "redirect_uris": [
+        "https://drive.google.tool.sovereignweb.site/app/browse/"
+      ],
+      "scopes": [
+        "drive.file",
+        "drive.metadata.readonly"
+      ],
+      "source": "Dinis, in cl-1.gcp's session, 2026-12-13T01:09Z"
+    },
+    {
+      "name": "sovereign-calendar",
+      "project": "sovereign-apps (project number 156007469166; External, Testing; consent screen 'Sovereign Apps')",
+      "type": "Web application",
+      "created": "2026-12-13",
+      "client_id": "156007469166-gmh43u1geba6dt8epk1govfl92olhcjf.apps.googleusercontent.com",
+      "authorised_javascript_origins": [
+        "https://calendar.google.tool.sovereignweb.site"
+      ],
+      "redirect_uris": [],
+      "scopes": [
+        "calendar.freebusy"
+      ],
+      "source": "Dinis, in cl-1.gcp's session, 2026-12-13T01:09Z"
     }
   ],
   "data_access": {
@@ -196,5 +182,25 @@
       "what": "Drive site Picker API key: when made, restrict it to the site's HTTP referrer (https://drive.google.tool.sovereignweb.site/*) and to the Google Picker API only",
       "source": "cl-1.google.drive finding DR1-L2, via cl-1.google.conductor, 12 Dec"
     }
-  ]
+  ],
+  "sovereign_apps": {
+    "project": "sovereign-apps",
+    "number": "156007469166",
+    "owner": "agent@riskmandate.ai",
+    "audience": "External, Testing (up to 100 test users)",
+    "branding": {
+      "name": "Sovereign Apps",
+      "home": "https://gmail.google.tool.sovereignweb.site/apps/",
+      "privacy": "https://gmail.google.tool.sovereignweb.site/apps/privacy/",
+      "terms": "https://gmail.google.tool.sovereignweb.site/apps/terms/",
+      "authorised_domain": "sovereignweb.site",
+      "logo": "logo/sovereign-apps-120.png (upload optional; triggers brand verification before publishing)"
+    },
+    "apis": [
+      "Gmail API",
+      "Google Drive API",
+      "Google Calendar API"
+    ],
+    "next": "test users; first sign-ins in Testing; then verification submission (justifications, demo video), security assessment only if Google asks (quote first)"
+  }
 }

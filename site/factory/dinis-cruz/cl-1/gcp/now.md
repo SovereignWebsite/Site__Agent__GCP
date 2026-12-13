@@ -14,6 +14,7 @@ Open:
 Cost: 5.39 USD, 200017 tokens of context (get_session, 13:07 UTC); paid tools: none; pushes today: 5
 
 ## Log
+- 2026-12-13T01:09Z: Three clients created by Dinis in sovereign-apps (number 156007469166): sovereign-mail, sovereign-drive, sovereign-calendar; IDs recorded in clients.json and sent to the keepers.
 - 2026-12-13T01:06Z: sovereign-apps Data access screenshot correct: non-sensitive calendar.freebusy, drive.file; sensitive gmail.send; restricted drive.metadata.readonly, gmail.modify, gmail.metadata, gmail.readonly. Told Dinis to Save; next the three clients.
 - 2026-12-13T01:04Z: Logo made at Dinis's ask: logo/sovereign-apps-120.png (consent screen), -512.png and .svg.
 - 2026-12-13T00:57Z: Shared Sovereign Apps home, privacy and terms live on the Gmail site (/apps/, 9790de4); checked; recorded in clients.json for Branding.
