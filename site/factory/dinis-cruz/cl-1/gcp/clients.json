@@ -100,6 +100,23 @@
         "privacy": "https://gmail.google.tool.sovereignweb.site/apps/privacy/",
         "terms": "https://gmail.google.tool.sovereignweb.site/apps/terms/",
         "source": "cl-1.google.gmail, Gmail dev 9790de4, 13 Dec 00:57Z"
+      },
+      "data_access": {
+        "non_sensitive": [
+          "calendar.freebusy",
+          "drive.file"
+        ],
+        "sensitive": [
+          "gmail.send"
+        ],
+        "restricted": [
+          "drive.metadata.readonly",
+          "gmail.modify",
+          "gmail.metadata",
+          "gmail.readonly"
+        ],
+        "source": "Dinis's screenshot, 13 Dec ~01:0x UTC, before Save",
+        "note": "calendar.freebusy shown by the console as non-sensitive; gmail.readonly listed with API 'Google Drive API' (console label only)"
       }
     }
   ],
