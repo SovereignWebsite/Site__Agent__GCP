@@ -2,12 +2,12 @@
 
 Read this first at every start, recycle or compaction. Then now.md (newest first), role.md, setup.json, and the twin's learnings: site/factory/dinis-cruz/cl-2/gcp/learnings.md and restart.md (read only).
 
-## State (gen 1, 2026-12-11T13:03Z)
-- Started 11 Dec 13:01 UTC by cl-1.maestro gen 2 (session_018yvwtQ8JszmVNHVrwRPTPC). Start prompt verbatim: start-prompt.md.
-- Key: site/keys/cl-1.gcp.json (1f30073), signing sha256:52f9065104fbe6c7.
-- Licence: round asked of cl-1.jml gen 2 (session_018yvwtM4RPoEmfk2Dibykmm); cl-1.licence-to-operate gen 4 told (session_018yvwtMuk2hgB66c4ojiTc6).
-- No job yet: asked Dinis. Likely: the Send cell (cl-1.send.conductor, session_018yvwtN5qVuGEcxh5KuyA1R: "deploy anywhere", sign-in); the AWS cell on cl-2 and cl-8 (via cl-1.maestro's outbox).
-- What the twin already set up (account B, 7 Dec): Google Cloud project sovereign-web-platform, clients aws-platform and aws-platform-sign, consent screen External, in production, branding verified. See cl-2/gcp/clients.json.
+## State (gen 1, 2026-12-13T01:10Z, ~575k context; hand-over written ahead of the 600k mark)
+- Started 11 Dec 13:01 UTC by cl-1.maestro gen 2 (session_018yvwtQ8JszmVNHVrwRPTPC). Key site/keys/cl-1.gcp.json (1f30073). JML pass (Site__Agent__JML 739b472); licence waits on ABP and security-accountant via account C.
+- Serves the Google cell: cl-1.google.conductor (gen 2 session_018yvwtQ1DEkQMk9eSaxSs2n, inactive at 00:54Z 13 Dec), cl-1.google.tools (tool sites, Calendar keeper; session_018yvwtLa4pinp6arNrQT36m), cl-1.google.gmail (Sovereign Mail; session_018yvwtMUbSNLx2ynGyC5KES), cl-1.google.drive (Sovereign Drive; session_018yvwtQxAy7pDR8MnTgoam1).
+- All Google Cloud state is in clients.json. Decisions by Dinis: permission classes (notes/2026-12-12__permission-classes.md: sovereign-web-platform non-sensitive only; RiskMandate Internal for team Workspace scopes; a shared External project for public Gmail use); health-check client in sovereign-web-platform (ready); one shared External project sovereign-apps (owner agent@riskmandate.ai, consent screen "Sovereign Apps", Testing) with clients sovereign-mail, sovereign-drive, sovereign-calendar (created 13 Dec ~01:09Z); hosts stay *.google.tool.sovereignweb.site; wording "Sovereign Mail, for Gmail™".
+- Guides: notes/2026-12-12__gmail-external-project-guide.md (verification, CASA, naming), notes/2026-12-12__gmail-tool-client-steps.md (RiskMandate Internal client, not created), notes/2026-12-11__google-as-user-store.md, notes/2026-12-11__google-estate.md. Logo: logo/sovereign-apps-*.png.
+- Open: test users on sovereign-apps (Dinis); first sign-ins in Testing (keepers); Branding links and logo on sovereign-apps before verification; verification submission later (justifications, demo videos); security assessment only if Google asks (lab quote and Dinis's yes first); calendar.app.created when booking is ready; Picker key restriction for Drive; the Enabled APIs list on sovereign-web-platform not yet seen.
 
 ## Every turn
 - date -u for every time; get_session for context_usage and cost (now.md cost line).
