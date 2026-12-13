@@ -94,7 +94,13 @@
       "state": "project created 12 Dec; APIs and Google Auth Platform next",
       "first": "agent@riskmandate.ai made an owner of the sovereignweb.site Search Console property",
       "app_name": "Sovereign Apps",
-      "project_id": "sovereign-apps"
+      "project_id": "sovereign-apps",
+      "branding_links": {
+        "home": "https://gmail.google.tool.sovereignweb.site/apps/",
+        "privacy": "https://gmail.google.tool.sovereignweb.site/apps/privacy/",
+        "terms": "https://gmail.google.tool.sovereignweb.site/apps/terms/",
+        "source": "cl-1.google.gmail, Gmail dev 9790de4, 13 Dec 00:57Z"
+      }
     }
   ],
   "secrets": "never recorded",
