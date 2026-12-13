@@ -159,6 +159,94 @@
         "calendar.freebusy"
       ],
       "source": "Dinis, in cl-1.gcp's session, 2026-12-13T01:09Z"
+    },
+    {
+      "name": "health-hub",
+      "project": "sovereign-web-platform (374618197906)",
+      "type": "Web application",
+      "created": "2026-12-13",
+      "client_id": "374618197906-vkv41iaj8igqjvj87q4mrg7dbdf7bqfo.apps.googleusercontent.com",
+      "authorised_javascript_origins": [
+        "https://health.sovereignweb.site"
+      ],
+      "redirect_uris": [],
+      "scopes_planned": [
+        "openid",
+        "email",
+        "profile",
+        "https://www.googleapis.com/auth/drive.appdata",
+        "https://www.googleapis.com/auth/drive.file"
+      ],
+      "site": "Site__Health, keeper cl-1.health.site",
+      "source": "Dinis, in cl-1.gcp's session, 2026-12-13 ~19:30 UTC (IDs pasted; origins as briefed)",
+      "state": "created; first sign-in not yet tested",
+      "note": "One client per site at Dinis's word ('each site should hold its own data'); whether clients in one project share the Drive app data folder is unproven (appdata-test not run), so each site keeps its own file names in app data meanwhile."
+    },
+    {
+      "name": "health-mykneescore",
+      "project": "sovereign-web-platform (374618197906)",
+      "type": "Web application",
+      "created": "2026-12-13",
+      "client_id": "374618197906-hn3p10b2k47hsb4d223l7hvuem9navgk.apps.googleusercontent.com",
+      "authorised_javascript_origins": [
+        "https://mykneescore.health.sovereignweb.site"
+      ],
+      "redirect_uris": [],
+      "scopes_planned": [
+        "openid",
+        "email",
+        "profile",
+        "https://www.googleapis.com/auth/drive.appdata",
+        "https://www.googleapis.com/auth/drive.file"
+      ],
+      "site": "Site__Health__MyKneeScore, keeper cl-1.health.mykneescore",
+      "source": "Dinis, in cl-1.gcp's session, 2026-12-13 ~19:30 UTC (IDs pasted; origins as briefed)",
+      "state": "created; first sign-in not yet tested",
+      "note": "One client per site at Dinis's word ('each site should hold its own data'); whether clients in one project share the Drive app data folder is unproven (appdata-test not run), so each site keeps its own file names in app data meanwhile."
+    },
+    {
+      "name": "health-metrics",
+      "project": "sovereign-web-platform (374618197906)",
+      "type": "Web application",
+      "created": "2026-12-13",
+      "client_id": "374618197906-rpkv10qeg7g96me2kt8rvi210q0ko9mt.apps.googleusercontent.com",
+      "authorised_javascript_origins": [
+        "https://metrics.health.sovereignweb.site"
+      ],
+      "redirect_uris": [],
+      "scopes_planned": [
+        "openid",
+        "email",
+        "profile",
+        "https://www.googleapis.com/auth/drive.appdata",
+        "https://www.googleapis.com/auth/drive.file"
+      ],
+      "site": "Site__Health__Metrics, keeper cl-1.health.metrics",
+      "source": "Dinis, in cl-1.gcp's session, 2026-12-13 ~19:30 UTC (IDs pasted; origins as briefed)",
+      "state": "created; first sign-in not yet tested",
+      "note": "One client per site at Dinis's word ('each site should hold its own data'); whether clients in one project share the Drive app data folder is unproven (appdata-test not run), so each site keeps its own file names in app data meanwhile."
+    },
+    {
+      "name": "health-supplements",
+      "project": "sovereign-web-platform (374618197906)",
+      "type": "Web application",
+      "created": "2026-12-13",
+      "client_id": "374618197906-7l0qf7vt267ekdps87d18rh380somqfg.apps.googleusercontent.com",
+      "authorised_javascript_origins": [
+        "https://supplements.health.sovereignweb.site"
+      ],
+      "redirect_uris": [],
+      "scopes_planned": [
+        "openid",
+        "email",
+        "profile",
+        "https://www.googleapis.com/auth/drive.appdata",
+        "https://www.googleapis.com/auth/drive.file"
+      ],
+      "site": "keeper to come (cl-1.health.conductor)",
+      "source": "Dinis, in cl-1.gcp's session, 2026-12-13 ~19:30 UTC (IDs pasted; origins as briefed)",
+      "state": "created; first sign-in not yet tested",
+      "note": "One client per site at Dinis's word ('each site should hold its own data'); whether clients in one project share the Drive app data folder is unproven (appdata-test not run), so each site keeps its own file names in app data meanwhile."
     }
   ],
   "data_access": {

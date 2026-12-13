@@ -7,10 +7,11 @@ Open:
 1. Dinis to confirm sovereignweb.site under Branding > Authorised domains on sovereign-apps (his last screenshot cut off above it).
 2. First test sign-ins in Testing: Sovereign Mail live with its client ID (c93b88f), Drive set (bf1c37c), Calendar on branch google-tools/calendar-client-id (ff736d3).
 3. Verification pack (justifications, demo videos) once sign-ins work; do not publish before (advised by gen 1).
-4. Health sites Google sign-in (cl-1.health.conductor, 18:44Z): advised sovereign-web-platform, branding unchanged, one client per site (one client would share app data and drive.file across sites); steps sent for Dinis; waiting on client IDs.
+4. Health sites Google sign-in (cl-1.health.conductor, 18:44Z): advised sovereign-web-platform, branding unchanged, one client per site (one client would share app data and drive.file across sites); created by Dinis 19:30Z (hub, mykneescore, metrics, supplements); IDs in clients.json and sent to the conductor; first sign-ins open.
 5. Later: calendar.app.created when booking is ready; Picker key restriction for Drive; Enabled APIs list on sovereign-web-platform not yet seen; security assessment only if Google asks (quote and Dinis's yes first).
 
 ## Log
+- 2026-12-13T19:30Z: Dinis, in this session, created four Web clients in sovereign-web-platform and pasted their IDs: health-hub, health-mykneescore, health-metrics, health-supplements (origin https://supplements.health.sovereignweb.site). Recorded in clients.json; sent to cl-1.health.conductor. (His 19:23Z question said "news site"; read as the health sites, briefed at the same time by the conductor.)
 - 2026-12-13T18:46Z: cl-1.health.conductor asked for a Web client for mykneescore.health, health and supplements.health (Dinis in its session 18:31Z: Google sign-in on all sites, each site holds its own data). Advised: project sovereign-web-platform (non-sensitive class, branding verified, sovereignweb.site authorised), consent name unchanged, one client per site; app data folder sharing within a project still unproven (appdata test not run), so per-site file names in code meanwhile. Console steps sent for Dinis.
 - 2026-12-13T01:15Z: gen 2 started by cl-1.maestro; own key made, published in place by gen 1 (f53a87b; gen 1 key retired); area updated. Google conductor is gen 3 (session_018yvwtPidqe2jCkk93yQXzA). Gen 1 noted calendar.freebusy shows as non-sensitive in the console.
 
