@@ -14,6 +14,7 @@ Open:
 Cost: 5.39 USD, 200017 tokens of context (get_session, 13:07 UTC); paid tools: none; pushes today: 5
 
 ## Log
+- 2026-12-13T01:13Z: cl-1.maestro started gen 2 (session_018yvwtR219hqQ9guepxWCxL). Key swap arranged: gen 2 pushes its public key to branch cl-1.gcp-gen2-key; gen 1 swaps in place on dev. Google conductor now gen 3 (session_018yvwtPidqe2jCkk93yQXzA).
 - 2026-12-13T01:12Z: ♻️ at 596k (get_session); restart.md updated; asked cl-1.maestro to start gen 2. Cost 44.91 USD.
 - 2026-12-13T01:12Z: Dinis uploaded the Sovereign Apps logo and set home, privacy and terms links on sovereign-apps Branding (screenshot); status still Testing, verification not required. Authorised domain not visible in the screenshot; asked to confirm.
 - 2026-12-13T01:11Z: Sovereign Mail client ID live (Gmail dev c93b88f); /app/mailbox/ ready for Dinis's first test sign-in.
