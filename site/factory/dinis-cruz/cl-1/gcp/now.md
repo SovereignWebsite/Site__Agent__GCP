@@ -11,6 +11,7 @@ Open:
 5. Later: calendar.app.created when booking is ready; Picker key restriction for Drive; Enabled APIs list on sovereign-web-platform not yet seen; security assessment only if Google asks (quote and Dinis's yes first).
 
 ## Log
+- 2026-12-14T00:30Z: cl-1.health.site: health.sovereignweb.site live with the health-hub client (Site__Health c43795c); /google/ shows the button; first real sign-in waits on a person.
 - 2026-12-13T19:33Z: cl-1.health.metrics wired the health-metrics client (Site__Health__Metrics 066c4d4), the five scopes, own app data file health-metrics.json; first real sign-in later via /records/?q1=1 by Dinis or a person he picks, after Semgrep passes.
 - 2026-12-13T19:33Z: cl-1.health.mykneescore: health-mykneescore client passes the pre-sign-in check (headless, real origin, CSP on): Google's pop-up shows "Sign in to continue to Sovereign Web Platform" with our client and the five scopes; no origin_mismatch or invalid_client. Real account sign-in, consent and Drive/Sheets calls wait on Dinis on the live site. Sheets calls need the Sheets API enabled in sovereign-web-platform (Enabled APIs list still not seen).
 - 2026-12-13T19:30Z: Dinis, in this session, created four Web clients in sovereign-web-platform and pasted their IDs: health-hub, health-mykneescore, health-metrics, health-supplements (origin https://supplements.health.sovereignweb.site). Recorded in clients.json; sent to cl-1.health.conductor. (His 19:23Z question said "news site"; read as the health sites, briefed at the same time by the conductor.)
