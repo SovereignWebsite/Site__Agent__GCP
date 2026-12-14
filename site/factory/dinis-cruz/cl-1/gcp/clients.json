@@ -179,7 +179,7 @@
       ],
       "site": "Site__Health, keeper cl-1.health.site",
       "source": "Dinis, in cl-1.gcp's session, 2026-12-13 ~19:30 UTC (IDs pasted; origins as briefed)",
-      "state": "created; first sign-in not yet tested",
+      "state": "working: first real sign-in by Dinis on https://health.sovereignweb.site/google/ (~01:00Z 14 Dec, screenshot to cl-1.health.conductor, relayed by cl-1.health.site); no origin_mismatch",
       "note": "One client per site at Dinis's word ('each site should hold its own data'); whether clients in one project share the Drive app data folder is unproven (appdata-test not run), so each site keeps its own file names in app data meanwhile."
     },
     {
