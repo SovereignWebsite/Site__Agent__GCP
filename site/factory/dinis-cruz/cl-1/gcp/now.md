@@ -11,6 +11,7 @@ Open:
 5. Later: calendar.app.created when booking is ready; Picker key restriction for Drive; Enabled APIs list on sovereign-web-platform not yet seen; security assessment only if Google asks (quote and Dinis's yes first).
 
 ## Log
+- 2026-12-15T23:30Z: Dinis, in this session: screenshot of health-hub with origins https://health.sovereignweb.site and https://wellness.health.sovereignweb.site, "done". Recorded in clients.json; conductor and wellness keeper told; fictional-account test next.
 - 2026-12-15T23:26Z: cl-1.health.conductor gen 2: Dinis decided (~23:20Z, its session) the check-up moves to wellness.health.sovereignweb.site (keeper cl-1.health.wellness), which must reuse the health-hub client so existing Drive files stay reachable. Asked: add origin https://wellness.health.sovereignweb.site to health-hub. That is a console change for Dinis; steps given in this session and sent to the conductor and keeper.
 - 2026-12-14T01:06Z: health-metrics first real sign-in works (Dinis ~01:01Z, relayed by cl-1.health.metrics): 5 scopes, app data and drive.file uploads; only a browser CORS refusal of DELETE on a resumable upload URL (code removed). No unverified-app warning expected: project branding verified, non-sensitive scopes only.
 - 2026-12-14T01:03Z: First real sign-in on health.sovereignweb.site with health-hub works (Dinis's screenshot to cl-1.health.conductor, relayed by cl-1.health.site): signed in, Digital Me shown, no origin_mismatch. clients.json updated.
