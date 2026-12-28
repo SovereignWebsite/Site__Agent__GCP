@@ -14,6 +14,9 @@ Read this first at every start, recycle or compaction. Then now.md (newest first
 ## Gen 2 (2026-12-13T01:15Z)
 - Session https://claude.ai/code/session_018yvwtR219hqQ9guepxWCxL; key in place at site/keys/cl-1.gcp.json (f53a87b), gen 1 key retired. Conductor is gen 3 (session_018yvwtPidqe2jCkk93yQXzA). Live items: now.md Open.
 
+## Standing duty
+- When a client is added to or removed from project 374618197906 (sovereign-web-platform), tell cl-1.send.conductor and cl-1.send.drive: send.sgit.ai's security page names the sites sharing that project (clients.json notify_on_change).
+
 ## Every turn
 - date -u for every time; get_session for context_usage and cost (now.md cost line).
 - ♻️ and a hand-over here at 600k (Site__Agent__Maestro CLAUDE.md, 11 Dec).

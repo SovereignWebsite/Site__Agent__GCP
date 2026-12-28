@@ -317,5 +317,16 @@
     ],
     "next": "test users; first sign-ins in Testing; then verification submission (justifications, demo video), security assessment only if Google asks (quote first)",
     "test_users": "3 added 13 Dec (names not recorded here)"
-  }
+  },
+  "notify_on_change": [
+    {
+      "what": "any site joining or leaving project 374618197906 (sovereign-web-platform)",
+      "tell": [
+        "cl-1.send.conductor@dinis",
+        "cl-1.send.drive@dinis"
+      ],
+      "why": "send.sgit.ai's security page (v0.2.40) names the sites sharing the project, on Dinis's word 28 Dec 15:22Z in cl-1.send.drive's session",
+      "since": "2026-12-28T15:27Z"
+    }
+  ]
 }
