@@ -255,6 +255,23 @@
       "source": "Dinis, in cl-1.gcp's session, 2026-12-13 ~19:30 UTC (IDs pasted; origins as briefed)",
       "state": "created; first sign-in not yet tested",
       "note": "One client per site at Dinis's word ('each site should hold its own data'); whether clients in one project share the Drive app data folder is unproven (appdata-test not run), so each site keeps its own file names in app data meanwhile."
+    },
+    {
+      "name": "send (name in console unknown)",
+      "project": "sovereign-web-platform (374618197906)",
+      "type": "Web application (assumed from redirect flow)",
+      "created": "2026-12-23 (per Send's config, not seen by cl-1.gcp)",
+      "client_id": "374618197906-f05p288skhvpi2qg0p0e1fns3kpldb2r.apps.googleusercontent.com",
+      "authorised_javascript_origins": [
+        "https://send.sgit.ai (presumed)"
+      ],
+      "redirect_uris": [
+        "https://send.sgit.ai/google/ (per Send's config)"
+      ],
+      "site": "send.sgit.ai, keeper cl-1.send.drive",
+      "source": "cl-1.send.drive, 2026-12-28 12:18Z (from its public config); created outside this register, not confirmed in the console",
+      "state": "live per cl-1.send.drive; used by Send alone as far as this register shows",
+      "open": "sgit.ai is not sovereignweb.site: it must be an authorised domain on the project's Branding, which is a branding change (verification status to check). Dinis to confirm with a screenshot of the client and Branding > Authorised domains."
     }
   ],
   "data_access": {
