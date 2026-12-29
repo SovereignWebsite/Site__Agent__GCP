@@ -11,6 +11,7 @@ Open:
 5. Later: calendar.app.created when booking is ready; Picker key restriction for Drive; Enabled APIs list on sovereign-web-platform not yet seen; security assessment only if Google asks (quote and Dinis's yes first).
 
 ## Log
+- 2026-12-29T14:45Z: cl-1.send.drive asked, by message only, for every client of project 374618197906 with origins, redirects and Drive use, seen vs inferred (an origin under review with cl-1.security.semgrep). Sent 8 entries from the register and notes; gaps: console-only additions since 15 Dec, origins of aws-platform clients never seen. A full Clients screenshot from Dinis would close it.
 - 2026-12-28T12:20Z: cl-1.send.drive: Send uses client 374618197906-f05p...db2r (project sovereign-web-platform; registered 23 Dec per its config, redirect https://send.sgit.ai/google/). Not made through this register; added to clients.json as reported. No listed site shares it. Open for Dinis: sgit.ai as an authorised domain on sovereign-web-platform Branding, and whether branding is still verified.
 - 2026-12-28T12:16Z: cl-1.send.drive asked which sites share send.sgit.ai's Google project and client. send.sgit.ai has no client in clients.json and its home page shows none. Asked it for the client ID; sent the public site lists of both projects.
 - 2026-12-15T23:30Z: Dinis, in this session: screenshot of health-hub with origins https://health.sovereignweb.site and https://wellness.health.sovereignweb.site, "done". Recorded in clients.json; conductor and wellness keeper told; fictional-account test next.
