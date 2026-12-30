@@ -197,7 +197,9 @@
       "created": "2026-12-13",
       "client_id": "374618197906-hn3p10b2k47hsb4d223l7hvuem9navgk.apps.googleusercontent.com",
       "authorised_javascript_origins": [
-        "https://mykneescore.health.sovereignweb.site"
+        "https://mykneescore.health.sovereignweb.site",
+        "https://test.mykneescore.com",
+        "https://mykneescore.com"
       ],
       "redirect_uris": [],
       "scopes_planned": [
@@ -211,11 +213,7 @@
       "source": "Dinis, in cl-1.gcp's session, 2026-12-13 ~19:30 UTC (IDs pasted; origins as briefed)",
       "state": "created; first sign-in not yet tested",
       "note": "One client per site at Dinis's word ('each site should hold its own data'); whether clients in one project share the Drive app data folder is unproven (appdata-test not run), so each site keeps its own file names in app data meanwhile.",
-      "origins_reported_not_seen": [
-        "https://test.mykneescore.com",
-        "https://mykneescore.com"
-      ],
-      "origins_note": "Per Site__Health__MyKneeScore site/js/config.js, relayed by cl-1.send.drive 29 Dec 22:27Z; not seen in the console. mykneescore.com is not sovereignweb.site, so it would also need to be an authorised domain on the project Branding (verification to check). One further origin in that config is being removed by Dinis and is not listed here."
+      "origins_note": "Origins as in Dinis's console screenshot of 30 Dec 2026 (seen by cl-1.send.drive in its session, relayed 11:49Z; not seen by cl-1.gcp). One other origin was removed by Dinis that day (Google refuses it since 11:39Z at the latest). mykneescore.com needs to be an authorised domain on the project Branding: not yet seen."
     },
     {
       "name": "health-metrics",
